@@ -1,0 +1,4265 @@
+{
+  "checkpoint2026": {
+    "key": "checkpoint2026",
+    "DOI": "10.48550/arXiv.2602.22107",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.48550/arXiv.2602.22107",
+        "http_status": 404
+      },
+      {
+        "registry": "OpenAlex",
+        "source_url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2602.22107",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2602.22107",
+    "title": "Don't stop me now: How Validation Criteria Affect Checkpoint Selection and Early Stopping",
+    "authors": [
+      {
+        "name": "Andrea Apicella",
+        "given": null,
+        "family": null
+      },
+      {
+        "name": "Francesco Isgrò",
+        "given": null,
+        "family": null
+      },
+      {
+        "name": "Andrea Pollastro",
+        "given": null,
+        "family": null
+      },
+      {
+        "name": "Roberto Prevete",
+        "given": null,
+        "family": null
+      }
+    ],
+    "year": 2026,
+    "registry": "OpenAlex",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live OpenAlex record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:47.405677+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "arXiv"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "last_page": null,
+      "type": "preprint",
+      "publication_date": "2026-02-25",
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:2602.22107",
+        "doi": "https://doi.org/10.48550/arxiv.2602.22107",
+        "is_oa": true,
+        "landing_page_url": "https://arxiv.org/abs/2602.22107",
+        "pdf_url": "https://arxiv.org/pdf/2602.22107",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "openalex_id": "https://openalex.org/W7131638294",
+      "abstract_inverted_index": {
+        "Checkpoint": [
+          0
+        ],
+        "selection": [
+          1
+        ],
+        "is": [
+          2,
+          19,
+          141
+        ],
+        "a": [
+          3,
+          17,
+          38
+        ],
+        "standard": [
+          4
+        ],
+        "component": [
+          5
+        ],
+        "of": [
+          6,
+          37,
+          59,
+          72,
+          151
+        ],
+        "neural": [
+          7
+        ],
+        "network": [
+          8
+        ],
+        "training,": [
+          9
+        ],
+        "yet": [
+          10
+        ],
+        "the": [
+          11,
+          24,
+          53,
+          57,
+          70,
+          82,
+          85,
+          89,
+          112,
+          144,
+          148,
+          152,
+          156,
+          161,
+          166
+        ],
+        "validation": [
+          12,
+          73,
+          86,
+          113
+        ],
+        "criterion": [
+          13,
+          26,
+          114
+        ],
+        "used": [
+          14,
+          29
+        ],
+        "to": [
+          15,
+          32,
+          44
+        ],
+        "select": [
+          16
+        ],
+        "checkpoint": [
+          18,
+          55,
+          96,
+          154
+        ],
+        "often": [
+          20
+        ],
+        "chosen": [
+          21
+        ],
+        "heuristically.": [
+          22
+        ],
+        "Moreover,": [
+          23
+        ],
+        "same": [
+          25,
+          162
+        ],
+        "may": [
+          27
+        ],
+        "be": [
+          28
+        ],
+        "either": [
+          30
+        ],
+        "only": [
+          31
+        ],
+        "rank": [
+          33
+        ],
+        "checkpoints": [
+          34,
+          60
+        ],
+        "after": [
+          35
+        ],
+        "completion": [
+          36
+        ],
+        "predefined": [
+          39,
+          104,
+          168
+        ],
+        "training": [
+          40,
+          47,
+          83,
+          100,
+          117,
+          127,
+          169
+        ],
+        "run": [
+          41
+        ],
+        "or": [
+          42
+        ],
+        "also": [
+          43,
+          115
+        ],
+        "determine": [
+          45
+        ],
+        "when": [
+          46
+        ],
+        "should": [
+          48
+        ],
+        "stop,": [
+          49
+        ],
+        "thereby": [
+          50
+        ],
+        "affecting": [
+          51
+        ],
+        "both": [
+          52
+        ],
+        "selected": [
+          54
+        ],
+        "and": [
+          56,
+          88,
+          93,
+          124,
+          129,
+          132,
+          155
+        ],
+        "set": [
+          58
+        ],
+        "available": [
+          61
+        ],
+        "for": [
+          62,
+          102,
+          160
+        ],
+        "selection.": [
+          63
+        ],
+        "In": [
+          64
+        ],
+        "this": [
+          65
+        ],
+        "work,": [
+          66
+        ],
+        "we": [
+          67
+        ],
+        "systematically": [
+          68
+        ],
+        "investigate": [
+          69
+        ],
+        "role": [
+          71
+        ],
+        "criteria": [
+          74
+        ],
+        "under": [
+          75
+        ],
+        "these": [
+          76
+        ],
+        "two": [
+          77
+        ],
+        "settings.": [
+          78
+        ],
+        "We": [
+          79,
+          119
+        ],
+        "separately": [
+          80
+        ],
+        "vary": [
+          81
+        ],
+        "loss,": [
+          84
+        ],
+        "criterion,": [
+          87
+        ],
+        "target": [
+          90,
+          137,
+          163
+        ],
+        "evaluation": [
+          91
+        ],
+        "metric,": [
+          92
+        ],
+        "compare": [
+          94
+        ],
+        "post-hoc": [
+          95
+        ],
+        "selection,": [
+          97
+        ],
+        "in": [
+          98,
+          110
+        ],
+        "which": [
+          99,
+          111
+        ],
+        "proceeds": [
+          101
+        ],
+        "all": [
+          103
+        ],
+        "epochs,": [
+          105
+        ],
+        "with": [
+          106
+        ],
+        "patience-based": [
+          107
+        ],
+        "early": [
+          108
+        ],
+        "stopping,": [
+          109
+        ],
+        "controls": [
+          116
+        ],
+        "termination.": [
+          118
+        ],
+        "consider": [
+          120
+        ],
+        "three": [
+          121
+        ],
+        "Cross-Entropy,": [
+          122
+        ],
+        "C-Loss,": [
+          123
+        ],
+        "PolyLoss": [
+          125
+        ],
+        "as": [
+          126,
+          136
+        ],
+        "losses,": [
+          128
+        ],
+        "accuracy,": [
+          130
+        ],
+        "macro-F1,": [
+          131
+        ],
+        "Matthews": [
+          133
+        ],
+        "correlation": [
+          134
+        ],
+        "coefficient": [
+          135
+        ],
+        "metrics.": [
+          138
+        ],
+        "Selection": [
+          139
+        ],
+        "quality": [
+          140
+        ],
+        "assessed": [
+          142
+        ],
+        "through": [
+          143
+        ],
+        "relative": [
+          145
+        ],
+        "gap": [
+          146
+        ],
+        "between": [
+          147
+        ],
+        "test": [
+          149,
+          158
+        ],
+        "performance": [
+          150,
+          159
+        ],
+        "validation-selected": [
+          153
+        ],
+        "best-observed": [
+          157
+        ],
+        "metric": [
+          164
+        ],
+        "over": [
+          165
+        ],
+        "complete": [
+          167
+        ],
+        "run.": [
+          170
+        ]
+      }
+    },
+    "publication_status": "PREPRINT"
+  },
+  "rootpose2024": {
+    "key": "rootpose2024",
+    "DOI": "10.34133/plantphenomics.0175",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.34133/plantphenomics.0175",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.34133/plantphenomics.0175",
+    "title": "Fast and Efficient Root Phenotyping via Pose Estimation",
+    "authors": [
+      {
+        "given": "Elizabeth M.",
+        "family": "Berrigan",
+        "name": "Elizabeth M. Berrigan"
+      },
+      {
+        "given": "Lin",
+        "family": "Wang",
+        "name": "Lin Wang"
+      },
+      {
+        "given": "Hannah",
+        "family": "Carrillo",
+        "name": "Hannah Carrillo"
+      },
+      {
+        "given": "Kimberly",
+        "family": "Echegoyen",
+        "name": "Kimberly Echegoyen"
+      },
+      {
+        "given": "Mikayla",
+        "family": "Kappes",
+        "name": "Mikayla Kappes"
+      },
+      {
+        "given": "Jorge",
+        "family": "Torres",
+        "name": "Jorge Torres"
+      },
+      {
+        "given": "Angel",
+        "family": "Ai-Perreira",
+        "name": "Angel Ai-Perreira"
+      },
+      {
+        "given": "Erica",
+        "family": "McCoy",
+        "name": "Erica McCoy"
+      },
+      {
+        "given": "Emily",
+        "family": "Shane",
+        "name": "Emily Shane"
+      },
+      {
+        "given": "Charles D.",
+        "family": "Copeland",
+        "name": "Charles D. Copeland"
+      },
+      {
+        "given": "Lauren",
+        "family": "Ragel",
+        "name": "Lauren Ragel"
+      },
+      {
+        "given": "Charidimos",
+        "family": "Georgousakis",
+        "name": "Charidimos Georgousakis"
+      },
+      {
+        "given": "Sanghwa",
+        "family": "Lee",
+        "name": "Sanghwa Lee"
+      },
+      {
+        "given": "Dawn",
+        "family": "Reynolds",
+        "name": "Dawn Reynolds"
+      },
+      {
+        "given": "Avery",
+        "family": "Talgo",
+        "name": "Avery Talgo"
+      },
+      {
+        "given": "Juan",
+        "family": "Gonzalez",
+        "name": "Juan Gonzalez"
+      },
+      {
+        "given": "Ling",
+        "family": "Zhang",
+        "name": "Ling Zhang"
+      },
+      {
+        "given": "Ashish B.",
+        "family": "Rajurkar",
+        "name": "Ashish B. Rajurkar"
+      },
+      {
+        "given": "Michel",
+        "family": "Ruiz",
+        "name": "Michel Ruiz"
+      },
+      {
+        "given": "Erin",
+        "family": "Daniels",
+        "name": "Erin Daniels"
+      },
+      {
+        "given": "Liezl",
+        "family": "Maree",
+        "name": "Liezl Maree"
+      },
+      {
+        "given": "Shree",
+        "family": "Pariyar",
+        "name": "Shree Pariyar"
+      },
+      {
+        "given": "Wolfgang",
+        "family": "Busch",
+        "name": "Wolfgang Busch"
+      },
+      {
+        "given": "Talmo D.",
+        "family": "Pereira",
+        "name": "Talmo D. Pereira"
+      }
+    ],
+    "year": 2024,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:38.776028+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Plant Phenomics"
+      ],
+      "volume": "6",
+      "issue": null,
+      "page": "0175",
+      "article-number": "0175",
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                12
+              ]
+            ],
+            "date-time": "2024-04-12T00:00:00Z",
+            "timestamp": 1712880000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 102,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  },
+  "rootex2025": {
+    "key": "rootex2025",
+    "DOI": "10.1016/j.compag.2025.110030",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1016/j.compag.2025.110030",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1016/j.compag.2025.110030",
+    "title": "RootEx: An automated method for barley root system extraction and evaluation",
+    "authors": [
+      {
+        "given": "Maichol",
+        "family": "Dadi",
+        "name": "Maichol Dadi"
+      },
+      {
+        "given": "Alessandra",
+        "family": "Lumini",
+        "name": "Alessandra Lumini"
+      },
+      {
+        "given": "Annalisa",
+        "family": "Franco",
+        "name": "Annalisa Franco"
+      }
+    ],
+    "year": 2025,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:40.521604+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Computers and Electronics in Agriculture"
+      ],
+      "volume": "230",
+      "issue": null,
+      "page": "110030",
+      "article-number": "110030",
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            3
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2025-03-01T00:00:00Z",
+            "timestamp": 1740787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2025-03-01T00:00:00Z",
+            "timestamp": 1740787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                1,
+                31
+              ]
+            ],
+            "date-time": "2025-01-31T00:00:00Z",
+            "timestamp": 1738281600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    }
+  },
+  "fernandez2022": {
+    "key": "fernandez2022",
+    "DOI": "10.1186/s13007-022-00960-5",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1186/s13007-022-00960-5",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1186/s13007-022-00960-5",
+    "title": "High-throughput and automatic structural and developmental root phenotyping on Arabidopsis seedlings",
+    "authors": [
+      {
+        "given": "Romain",
+        "family": "Fernandez",
+        "name": "Romain Fernandez"
+      },
+      {
+        "given": "Amandine",
+        "family": "Crabos",
+        "name": "Amandine Crabos"
+      },
+      {
+        "given": "Morgan",
+        "family": "Maillard",
+        "name": "Morgan Maillard"
+      },
+      {
+        "given": "Philippe",
+        "family": "Nacry",
+        "name": "Philippe Nacry"
+      },
+      {
+        "given": "Christophe",
+        "family": "Pradal",
+        "name": "Christophe Pradal"
+      }
+    ],
+    "year": 2022,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:38.498238+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Plant Methods"
+      ],
+      "volume": "18",
+      "issue": "1",
+      "page": null,
+      "article-number": "127",
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            1
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            1
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ]
+    }
+  },
+  "chronoroot2026": {
+    "key": "chronoroot2026",
+    "DOI": "10.1093/gigascience/giag018",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1093/gigascience/giag018",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1093/gigascience/giag018",
+    "title": "ChronoRoot 2.0: an open AI-powered platform for 2D temporal plant phenotyping",
+    "authors": [
+      {
+        "given": "Nicolás",
+        "family": "Gaggion",
+        "name": "Nicolás Gaggion"
+      },
+      {
+        "given": "Noelia A",
+        "family": "Boccardo",
+        "name": "Noelia A Boccardo"
+      },
+      {
+        "given": "Rodrigo",
+        "family": "Bonazzola",
+        "name": "Rodrigo Bonazzola"
+      },
+      {
+        "given": "María Florencia",
+        "family": "Legascue",
+        "name": "María Florencia Legascue"
+      },
+      {
+        "given": "María Florencia",
+        "family": "Mammarella",
+        "name": "María Florencia Mammarella"
+      },
+      {
+        "given": "Florencia Sol",
+        "family": "Rodriguez",
+        "name": "Florencia Sol Rodriguez"
+      },
+      {
+        "given": "Federico Emanuel",
+        "family": "Aballay",
+        "name": "Federico Emanuel Aballay"
+      },
+      {
+        "given": "Florencia Belén",
+        "family": "Catulo",
+        "name": "Florencia Belén Catulo"
+      },
+      {
+        "given": "Andana",
+        "family": "Barrios",
+        "name": "Andana Barrios"
+      },
+      {
+        "given": "Luciano J",
+        "family": "Santoro",
+        "name": "Luciano J Santoro"
+      },
+      {
+        "given": "Franco",
+        "family": "Accavallo",
+        "name": "Franco Accavallo"
+      },
+      {
+        "given": "Santiago Nahuel",
+        "family": "Villarreal",
+        "name": "Santiago Nahuel Villarreal"
+      },
+      {
+        "given": "Leonardo I",
+        "family": "Pereyra-Bistrain",
+        "name": "Leonardo I Pereyra-Bistrain"
+      },
+      {
+        "given": "Moussa",
+        "family": "Benhamed",
+        "name": "Moussa Benhamed"
+      },
+      {
+        "given": "Martin",
+        "family": "Crespi",
+        "name": "Martin Crespi"
+      },
+      {
+        "given": "Martiniano María",
+        "family": "Ricardi",
+        "name": "Martiniano María Ricardi"
+      },
+      {
+        "given": "Ezequiel",
+        "family": "Petrillo",
+        "name": "Ezequiel Petrillo"
+      },
+      {
+        "given": "Thomas",
+        "family": "Blein",
+        "name": "Thomas Blein"
+      },
+      {
+        "given": "Federico",
+        "family": "Ariel",
+        "name": "Federico Ariel"
+      },
+      {
+        "given": "Enzo",
+        "family": "Ferrante",
+        "name": "Enzo Ferrante"
+      }
+    ],
+    "year": 2026,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:38.006171+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "GigaScience"
+      ],
+      "volume": "15",
+      "issue": null,
+      "page": null,
+      "article-number": "giag018",
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            21
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            28
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                28
+              ]
+            ],
+            "date-time": "2026-02-28T00:00:00Z",
+            "timestamp": 1772236800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 58,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  },
+  "facrsa2025": {
+    "key": "facrsa2025",
+    "DOI": "10.1016/j.cj.2025.09.011",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1016/j.cj.2025.09.011",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1016/j.cj.2025.09.011",
+    "title": "faCRSA: An automated pipeline for high-throughput analysis of crop root system architecture",
+    "authors": [
+      {
+        "given": "Jiakun",
+        "family": "Ge",
+        "name": "Jiakun Ge"
+      },
+      {
+        "given": "Ruinan",
+        "family": "Zhang",
+        "name": "Ruinan Zhang"
+      },
+      {
+        "given": "Yujie",
+        "family": "He",
+        "name": "Yujie He"
+      },
+      {
+        "given": "Zhuangzhuang",
+        "family": "Sun",
+        "name": "Zhuangzhuang Sun"
+      },
+      {
+        "given": "Qing",
+        "family": "Li",
+        "name": "Qing Li"
+      },
+      {
+        "given": "Shichao",
+        "family": "Jin",
+        "name": "Shichao Jin"
+      },
+      {
+        "given": "Jian",
+        "family": "Cai",
+        "name": "Jian Cai"
+      },
+      {
+        "given": "Qin",
+        "family": "Zhou",
+        "name": "Qin Zhou"
+      },
+      {
+        "given": "Mei",
+        "family": "Huang",
+        "name": "Mei Huang"
+      },
+      {
+        "given": "Xiao",
+        "family": "Wang",
+        "name": "Xiao Wang"
+      },
+      {
+        "given": "Dong",
+        "family": "Jiang",
+        "name": "Dong Jiang"
+      }
+    ],
+    "year": 2025,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:40.409538+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "The Crop Journal"
+      ],
+      "volume": "13",
+      "issue": "6",
+      "page": "1919-1927",
+      "article-number": null,
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2025-12-01T00:00:00Z",
+            "timestamp": 1764547200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2025-12-01T00:00:00Z",
+            "timestamp": 1764547200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                14
+              ]
+            ],
+            "date-time": "2025-10-14T00:00:00Z",
+            "timestamp": 1760400000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    }
+  },
+  "resnet2016": {
+    "key": "resnet2016",
+    "DOI": "10.1109/CVPR.2016.90",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1109/CVPR.2016.90",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1109/CVPR.2016.90",
+    "title": "Deep Residual Learning for Image Recognition",
+    "authors": [
+      {
+        "given": "Kaiming",
+        "family": "He",
+        "name": "Kaiming He"
+      },
+      {
+        "given": "Xiangyu",
+        "family": "Zhang",
+        "name": "Xiangyu Zhang"
+      },
+      {
+        "given": "Shaoqing",
+        "family": "Ren",
+        "name": "Shaoqing Ren"
+      },
+      {
+        "given": "Jian",
+        "family": "Sun",
+        "name": "Jian Sun"
+      }
+    ],
+    "year": 2016,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:42.144970+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": "770-778",
+      "article-number": null,
+      "publisher": "IEEE",
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            6
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            6
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": null
+    }
+  },
+  "nnunet2021": {
+    "key": "nnunet2021",
+    "DOI": "10.1038/s41592-020-01008-z",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1038/s41592-020-01008-z",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1038/s41592-020-01008-z",
+    "title": "nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation",
+    "authors": [
+      {
+        "given": "Fabian",
+        "family": "Isensee",
+        "name": "Fabian Isensee"
+      },
+      {
+        "given": "Paul F.",
+        "family": "Jaeger",
+        "name": "Paul F. Jaeger"
+      },
+      {
+        "given": "Simon A. A.",
+        "family": "Kohl",
+        "name": "Simon A. A. Kohl"
+      },
+      {
+        "given": "Jens",
+        "family": "Petersen",
+        "name": "Jens Petersen"
+      },
+      {
+        "given": "Klaus H.",
+        "family": "Maier-Hein",
+        "name": "Klaus H. Maier-Hein"
+      }
+    ],
+    "year": 2021,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:44.926907+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Nature Methods"
+      ],
+      "volume": "18",
+      "issue": "2",
+      "page": "203-211",
+      "article-number": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            12,
+            7
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            2
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            12,
+            7
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                7
+              ]
+            ],
+            "date-time": "2020-12-07T00:00:00Z",
+            "timestamp": 1607299200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                7
+              ]
+            ],
+            "date-time": "2020-12-07T00:00:00Z",
+            "timestamp": 1607299200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ]
+    }
+  },
+  "nnunet2024": {
+    "key": "nnunet2024",
+    "DOI": "10.1007/978-3-031-72114-4_47",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1007/978-3-031-72114-4_47",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1007/978-3-031-72114-4_47",
+    "title": "nnU-Net Revisited: A Call for Rigorous Validation in 3D Medical Image Segmentation",
+    "authors": [
+      {
+        "given": "Fabian",
+        "family": "Isensee",
+        "name": "Fabian Isensee"
+      },
+      {
+        "given": "Tassilo",
+        "family": "Wald",
+        "name": "Tassilo Wald"
+      },
+      {
+        "given": "Constantin",
+        "family": "Ulrich",
+        "name": "Constantin Ulrich"
+      },
+      {
+        "given": "Michael",
+        "family": "Baumgartner",
+        "name": "Michael Baumgartner"
+      },
+      {
+        "given": "Saikat",
+        "family": "Roy",
+        "name": "Saikat Roy"
+      },
+      {
+        "given": "Klaus",
+        "family": "Maier-Hein",
+        "name": "Klaus Maier-Hein"
+      },
+      {
+        "given": "Paul F.",
+        "family": "Jäger",
+        "name": "Paul F. Jäger"
+      }
+    ],
+    "year": 2024,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:44.701465+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Lecture Notes in Computer Science",
+        "Medical Image Computing and Computer Assisted Intervention – MICCAI 2024"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": "488-498",
+      "article-number": null,
+      "publisher": "Springer Nature Switzerland",
+      "type": "book-chapter",
+      "published": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            3
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ]
+    }
+  },
+  "rootlength2024": {
+    "key": "rootlength2024",
+    "DOI": "10.34133/plantphenomics.0132",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.34133/plantphenomics.0132",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.34133/plantphenomics.0132",
+    "title": "Automatic Root Length Estimation from Images Acquired In Situ without Segmentation",
+    "authors": [
+      {
+        "given": "Faina",
+        "family": "Khoroshevsky",
+        "name": "Faina Khoroshevsky"
+      },
+      {
+        "given": "Kaining",
+        "family": "Zhou",
+        "name": "Kaining Zhou"
+      },
+      {
+        "given": "Sharon",
+        "family": "Chemweno",
+        "name": "Sharon Chemweno"
+      },
+      {
+        "given": "Yael",
+        "family": "Edan",
+        "name": "Yael Edan"
+      },
+      {
+        "given": "Aharon",
+        "family": "Bar-Hillel",
+        "name": "Aharon Bar-Hillel"
+      },
+      {
+        "given": "Ofer",
+        "family": "Hadar",
+        "name": "Ofer Hadar"
+      },
+      {
+        "given": "Boris",
+        "family": "Rewald",
+        "name": "Boris Rewald"
+      },
+      {
+        "given": "Pavel",
+        "family": "Baykalov",
+        "name": "Pavel Baykalov"
+      },
+      {
+        "given": "Jhonathan E.",
+        "family": "Ephrath",
+        "name": "Jhonathan E. Ephrath"
+      },
+      {
+        "given": "Naftali",
+        "family": "Lazarovitch",
+        "name": "Naftali Lazarovitch"
+      }
+    ],
+    "year": 2024,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:37.548154+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Plant Phenomics"
+      ],
+      "volume": "6",
+      "issue": null,
+      "page": "0132",
+      "article-number": "0132",
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                12
+              ]
+            ],
+            "date-time": "2024-01-12T00:00:00Z",
+            "timestamp": 1705017600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 11,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  },
+  "hierseg2022": {
+    "key": "hierseg2022",
+    "DOI": "10.1109/cvpr52688.2022.00131",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1109/cvpr52688.2022.00131",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1109/cvpr52688.2022.00131",
+    "title": "Deep Hierarchical Semantic Segmentation",
+    "authors": [
+      {
+        "given": "Liulei",
+        "family": "Li",
+        "name": "Liulei Li"
+      },
+      {
+        "given": "Tianfei",
+        "family": "Zhou",
+        "name": "Tianfei Zhou"
+      },
+      {
+        "given": "Wenguan",
+        "family": "Wang",
+        "name": "Wenguan Wang"
+      },
+      {
+        "given": "Jianwu",
+        "family": "Li",
+        "name": "Jianwu Li"
+      },
+      {
+        "given": "Yi",
+        "family": "Yang",
+        "name": "Yi Yang"
+      }
+    ],
+    "year": 2022,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:45.109501+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": "1236-1247",
+      "article-number": null,
+      "publisher": "IEEE",
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            6
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            6
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2022-06-01T00:00:00Z",
+            "timestamp": 1654041600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2022-06-01T00:00:00Z",
+            "timestamp": 1654041600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ]
+    }
+  },
+  "rsml2015": {
+    "key": "rsml2015",
+    "DOI": "10.1104/pp.114.253625",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1104/pp.114.253625",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1104/pp.114.253625",
+    "title": "Root System Markup Language: Toward a Unified Root Architecture Description Language",
+    "authors": [
+      {
+        "given": "Guillaume",
+        "family": "Lobet",
+        "name": "Guillaume Lobet"
+      },
+      {
+        "given": "Michael P.",
+        "family": "Pound",
+        "name": "Michael P. Pound"
+      },
+      {
+        "given": "Julien",
+        "family": "Diener",
+        "name": "Julien Diener"
+      },
+      {
+        "given": "Christophe",
+        "family": "Pradal",
+        "name": "Christophe Pradal"
+      },
+      {
+        "given": "Xavier",
+        "family": "Draye",
+        "name": "Xavier Draye"
+      },
+      {
+        "given": "Christophe",
+        "family": "Godin",
+        "name": "Christophe Godin"
+      },
+      {
+        "given": "Mathieu",
+        "family": "Javaux",
+        "name": "Mathieu Javaux"
+      },
+      {
+        "given": "Daniel",
+        "family": "Leitner",
+        "name": "Daniel Leitner"
+      },
+      {
+        "given": "Félicien",
+        "family": "Meunier",
+        "name": "Félicien Meunier"
+      },
+      {
+        "given": "Philippe",
+        "family": "Nacry",
+        "name": "Philippe Nacry"
+      },
+      {
+        "given": "Tony P.",
+        "family": "Pridmore",
+        "name": "Tony P. Pridmore"
+      },
+      {
+        "given": "Andrea",
+        "family": "Schnepf",
+        "name": "Andrea Schnepf"
+      }
+    ],
+    "year": 2015,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:46.423257+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Plant Physiology"
+      ],
+      "volume": "167",
+      "issue": "3",
+      "page": "617-627",
+      "article-number": null,
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            1,
+            22
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2015,
+            3
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2015,
+            1,
+            22
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2016-03-01T00:00:00Z",
+            "timestamp": 1456790400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 404,
+          "URL": "http://aspb.org/publications/aspb-journals/open-articles"
+        }
+      ]
+    }
+  },
+  "adamw2017": {
+    "key": "adamw2017",
+    "DOI": "10.48550/arXiv.1711.05101",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.48550/arXiv.1711.05101",
+        "http_status": 404
+      },
+      {
+        "registry": "OpenAlex",
+        "source_url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.1711.05101",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.1711.05101",
+    "title": "Decoupled Weight Decay Regularization",
+    "authors": [
+      {
+        "name": "Ilya Loshchilov",
+        "given": null,
+        "family": null
+      },
+      {
+        "name": "Frank Hutter",
+        "given": null,
+        "family": null
+      }
+    ],
+    "year": 2017,
+    "registry": "OpenAlex",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live OpenAlex record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:43.850439+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "arXiv"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "last_page": null,
+      "type": "preprint",
+      "publication_date": "2017-11-14",
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:1711.05101",
+        "doi": "https://doi.org/10.48550/arxiv.1711.05101",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/1711.05101",
+        "pdf_url": "https://arxiv.org/pdf/1711.05101",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "openalex_id": "https://openalex.org/W2908510526",
+      "abstract_inverted_index": {
+        "L$_2$": [
+          0,
+          42
+        ],
+        "regularization": [
+          1,
+          5,
+          43,
+          73
+        ],
+        "and": [
+          2,
+          116,
+          118,
+          159,
+          167
+        ],
+        "weight": [
+          3,
+          71,
+          77,
+          102,
+          150
+        ],
+        "decay": [
+          4,
+          72,
+          78,
+          103,
+          151
+        ],
+        "are": [
+          6
+        ],
+        "equivalent": [
+          7
+        ],
+        "for": [
+          8,
+          28,
+          112,
+          173
+        ],
+        "standard": [
+          9,
+          114
+        ],
+        "stochastic": [
+          10
+        ],
+        "gradient": [
+          11,
+          30
+        ],
+        "descent": [
+          12
+        ],
+        "(when": [
+          13
+        ],
+        "rescaled": [
+          14
+        ],
+        "by": [
+          15,
+          74,
+          144,
+          156
+        ],
+        "the": [
+          16,
+          26,
+          56,
+          67,
+          76,
+          80,
+          85,
+          98,
+          106,
+          109,
+          145,
+          160,
+          169
+        ],
+        "learning": [
+          17,
+          110
+        ],
+        "rate),": [
+          18
+        ],
+        "but": [
+          19
+        ],
+        "as": [
+          20,
+          33
+        ],
+        "we": [
+          21,
+          58,
+          60
+        ],
+        "demonstrate": [
+          22
+        ],
+        "this": [
+          23
+        ],
+        "is": [
+          24,
+          176
+        ],
+        "\\emph{not}": [
+          25
+        ],
+        "case": [
+          27
+        ],
+        "adaptive": [
+          29
+        ],
+        "algorithms,": [
+          31
+        ],
+        "such": [
+          32
+        ],
+        "Adam.": [
+          34
+        ],
+        "While": [
+          35
+        ],
+        "common": [
+          36
+        ],
+        "implementations": [
+          37
+        ],
+        "of": [
+          38,
+          70,
+          101,
+          108
+        ],
+        "these": [
+          39
+        ],
+        "algorithms": [
+          40
+        ],
+        "employ": [
+          41
+        ],
+        "(often": [
+          44
+        ],
+        "calling": [
+          45
+        ],
+        "it": [
+          46,
+          126,
+          139,
+          164
+        ],
+        "\"weight": [
+          47
+        ],
+        "decay\"": [
+          48
+        ],
+        "in": [
+          49,
+          165
+        ],
+        "what": [
+          50
+        ],
+        "may": [
+          51
+        ],
+        "be": [
+          52
+        ],
+        "misleading": [
+          53
+        ],
+        "due": [
+          54
+        ],
+        "to": [
+          55,
+          65,
+          127
+        ],
+        "inequivalence": [
+          57
+        ],
+        "expose),": [
+          59
+        ],
+        "propose": [
+          61
+        ],
+        "a": [
+          62
+        ],
+        "simple": [
+          63
+        ],
+        "modification": [
+          64,
+          95
+        ],
+        "recover": [
+          66
+        ],
+        "original": [
+          68
+        ],
+        "formulation": [
+          69
+        ],
+        "\\emph{decoupling}": [
+          75
+        ],
+        "from": [
+          79,
+          105
+        ],
+        "optimization": [
+          81
+        ],
+        "steps": [
+          82
+        ],
+        "taken": [
+          83
+        ],
+        "w.r.t.": [
+          84
+        ],
+        "loss": [
+          86
+        ],
+        "function.": [
+          87
+        ],
+        "We": [
+          88
+        ],
+        "provide": [
+          89
+        ],
+        "empirical": [
+          90
+        ],
+        "evidence": [
+          91
+        ],
+        "that": [
+          92
+        ],
+        "our": [
+          93,
+          174
+        ],
+        "proposed": [
+          94,
+          148
+        ],
+        "(i)": [
+          96
+        ],
+        "decouples": [
+          97
+        ],
+        "optimal": [
+          99
+        ],
+        "choice": [
+          100
+        ],
+        "factor": [
+          104
+        ],
+        "setting": [
+          107
+        ],
+        "rate": [
+          111
+        ],
+        "both": [
+          113
+        ],
+        "SGD": [
+          115,
+          130
+        ],
+        "Adam": [
+          117
+        ],
+        "(ii)": [
+          119
+        ],
+        "substantially": [
+          120
+        ],
+        "improves": [
+          121
+        ],
+        "Adam's": [
+          122
+        ],
+        "generalization": [
+          123
+        ],
+        "performance,": [
+          124
+        ],
+        "allowing": [
+          125
+        ],
+        "compete": [
+          128
+        ],
+        "with": [
+          129,
+          131
+        ],
+        "momentum": [
+          132
+        ],
+        "on": [
+          133
+        ],
+        "image": [
+          134
+        ],
+        "classification": [
+          135
+        ],
+        "datasets": [
+          136
+        ],
+        "(on": [
+          137
+        ],
+        "which": [
+          138
+        ],
+        "was": [
+          140
+        ],
+        "previously": [
+          141
+        ],
+        "typically": [
+          142
+        ],
+        "outperformed": [
+          143
+        ],
+        "latter).": [
+          146
+        ],
+        "Our": [
+          147
+        ],
+        "decoupled": [
+          149
+        ],
+        "has": [
+          152,
+          162
+        ],
+        "already": [
+          153
+        ],
+        "been": [
+          154
+        ],
+        "adopted": [
+          155
+        ],
+        "many": [
+          157
+        ],
+        "researchers,": [
+          158
+        ],
+        "community": [
+          161
+        ],
+        "implemented": [
+          163
+        ],
+        "TensorFlow": [
+          166
+        ],
+        "PyTorch;": [
+          168
+        ],
+        "complete": [
+          170
+        ],
+        "source": [
+          171
+        ],
+        "code": [
+          172
+        ],
+        "experiments": [
+          175
+        ],
+        "available": [
+          177
+        ],
+        "at": [
+          178
+        ],
+        "https://github.com/loshchil/AdamW-and-SGDW": [
+          179
+        ]
+      }
+    },
+    "publication_status": "PREPRINT; cited as the verified 2017 arXiv version, not an unverified 2019 proceedings record"
+  },
+  "rootdiffusion2026": {
+    "key": "rootdiffusion2026",
+    "DOI": "10.64898/2026.10.30.763050",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.64898/2026.10.30.763050",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.64898/2026.10.30.763050",
+    "title": "Diffusion-Based Synthetic Pretraining for Segmenting Roots in Soil from Rhizotron Images",
+    "authors": [
+      {
+        "given": "Fengjiao",
+        "family": "Lu",
+        "name": "Fengjiao Lu"
+      },
+      {
+        "given": "Gert",
+        "family": "Kootstra",
+        "name": "Gert Kootstra"
+      },
+      {
+        "given": "Zane K.J.",
+        "family": "Hartley",
+        "name": "Zane K.J. Hartley"
+      },
+      {
+        "given": "Rick",
+        "family": "van de Zedde",
+        "name": "Rick van de Zedde"
+      },
+      {
+        "given": "Michael P",
+        "family": "Pound",
+        "name": "Michael P Pound"
+      },
+      {
+        "given": "Viola",
+        "family": "Willemsen",
+        "name": "Viola Willemsen"
+      }
+    ],
+    "year": 2026,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:41.413406+00:00",
+    "registry_metadata": {
+      "container-title": [],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "article-number": null,
+      "publisher": "openRxiv",
+      "type": "posted-content",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            2
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                2
+              ]
+            ],
+            "date-time": "2026-11-02T00:00:00Z",
+            "timestamp": 1793577600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    "publication_status": "PREPRINT"
+  },
+  "metrics2024": {
+    "key": "metrics2024",
+    "DOI": "10.1038/s41592-023-02151-z",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1038/s41592-023-02151-z",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1038/s41592-023-02151-z",
+    "title": "Metrics reloaded: recommendations for image analysis validation",
+    "authors": [
+      {
+        "given": "Lena",
+        "family": "Maier-Hein",
+        "name": "Lena Maier-Hein"
+      },
+      {
+        "given": "Annika",
+        "family": "Reinke",
+        "name": "Annika Reinke"
+      },
+      {
+        "given": "Patrick",
+        "family": "Godau",
+        "name": "Patrick Godau"
+      },
+      {
+        "given": "Minu D.",
+        "family": "Tizabi",
+        "name": "Minu D. Tizabi"
+      },
+      {
+        "given": "Florian",
+        "family": "Buettner",
+        "name": "Florian Buettner"
+      },
+      {
+        "given": "Evangelia",
+        "family": "Christodoulou",
+        "name": "Evangelia Christodoulou"
+      },
+      {
+        "given": "Ben",
+        "family": "Glocker",
+        "name": "Ben Glocker"
+      },
+      {
+        "given": "Fabian",
+        "family": "Isensee",
+        "name": "Fabian Isensee"
+      },
+      {
+        "given": "Jens",
+        "family": "Kleesiek",
+        "name": "Jens Kleesiek"
+      },
+      {
+        "given": "Michal",
+        "family": "Kozubek",
+        "name": "Michal Kozubek"
+      },
+      {
+        "given": "Mauricio",
+        "family": "Reyes",
+        "name": "Mauricio Reyes"
+      },
+      {
+        "given": "Michael A.",
+        "family": "Riegler",
+        "name": "Michael A. Riegler"
+      },
+      {
+        "given": "Manuel",
+        "family": "Wiesenfarth",
+        "name": "Manuel Wiesenfarth"
+      },
+      {
+        "given": "A. Emre",
+        "family": "Kavur",
+        "name": "A. Emre Kavur"
+      },
+      {
+        "given": "Carole H.",
+        "family": "Sudre",
+        "name": "Carole H. Sudre"
+      },
+      {
+        "given": "Michael",
+        "family": "Baumgartner",
+        "name": "Michael Baumgartner"
+      },
+      {
+        "given": "Matthias",
+        "family": "Eisenmann",
+        "name": "Matthias Eisenmann"
+      },
+      {
+        "given": "Doreen",
+        "family": "Heckmann-Nötzel",
+        "name": "Doreen Heckmann-Nötzel"
+      },
+      {
+        "given": "Tim",
+        "family": "Rädsch",
+        "name": "Tim Rädsch"
+      },
+      {
+        "given": "Laura",
+        "family": "Acion",
+        "name": "Laura Acion"
+      },
+      {
+        "given": "Michela",
+        "family": "Antonelli",
+        "name": "Michela Antonelli"
+      },
+      {
+        "given": "Tal",
+        "family": "Arbel",
+        "name": "Tal Arbel"
+      },
+      {
+        "given": "Spyridon",
+        "family": "Bakas",
+        "name": "Spyridon Bakas"
+      },
+      {
+        "given": "Arriel",
+        "family": "Benis",
+        "name": "Arriel Benis"
+      },
+      {
+        "given": "Matthew B.",
+        "family": "Blaschko",
+        "name": "Matthew B. Blaschko"
+      },
+      {
+        "given": "M. Jorge",
+        "family": "Cardoso",
+        "name": "M. Jorge Cardoso"
+      },
+      {
+        "given": "Veronika",
+        "family": "Cheplygina",
+        "name": "Veronika Cheplygina"
+      },
+      {
+        "given": "Beth A.",
+        "family": "Cimini",
+        "name": "Beth A. Cimini"
+      },
+      {
+        "given": "Gary S.",
+        "family": "Collins",
+        "name": "Gary S. Collins"
+      },
+      {
+        "given": "Keyvan",
+        "family": "Farahani",
+        "name": "Keyvan Farahani"
+      },
+      {
+        "given": "Luciana",
+        "family": "Ferrer",
+        "name": "Luciana Ferrer"
+      },
+      {
+        "given": "Adrian",
+        "family": "Galdran",
+        "name": "Adrian Galdran"
+      },
+      {
+        "given": "Bram",
+        "family": "van Ginneken",
+        "name": "Bram van Ginneken"
+      },
+      {
+        "given": "Robert",
+        "family": "Haase",
+        "name": "Robert Haase"
+      },
+      {
+        "given": "Daniel A.",
+        "family": "Hashimoto",
+        "name": "Daniel A. Hashimoto"
+      },
+      {
+        "given": "Michael M.",
+        "family": "Hoffman",
+        "name": "Michael M. Hoffman"
+      },
+      {
+        "given": "Merel",
+        "family": "Huisman",
+        "name": "Merel Huisman"
+      },
+      {
+        "given": "Pierre",
+        "family": "Jannin",
+        "name": "Pierre Jannin"
+      },
+      {
+        "given": "Charles E.",
+        "family": "Kahn",
+        "name": "Charles E. Kahn"
+      },
+      {
+        "given": "Dagmar",
+        "family": "Kainmueller",
+        "name": "Dagmar Kainmueller"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Kainz",
+        "name": "Bernhard Kainz"
+      },
+      {
+        "given": "Alexandros",
+        "family": "Karargyris",
+        "name": "Alexandros Karargyris"
+      },
+      {
+        "given": "Alan",
+        "family": "Karthikesalingam",
+        "name": "Alan Karthikesalingam"
+      },
+      {
+        "given": "Florian",
+        "family": "Kofler",
+        "name": "Florian Kofler"
+      },
+      {
+        "given": "Annette",
+        "family": "Kopp-Schneider",
+        "name": "Annette Kopp-Schneider"
+      },
+      {
+        "given": "Anna",
+        "family": "Kreshuk",
+        "name": "Anna Kreshuk"
+      },
+      {
+        "given": "Tahsin",
+        "family": "Kurc",
+        "name": "Tahsin Kurc"
+      },
+      {
+        "given": "Bennett A.",
+        "family": "Landman",
+        "name": "Bennett A. Landman"
+      },
+      {
+        "given": "Geert",
+        "family": "Litjens",
+        "name": "Geert Litjens"
+      },
+      {
+        "given": "Amin",
+        "family": "Madani",
+        "name": "Amin Madani"
+      },
+      {
+        "given": "Klaus",
+        "family": "Maier-Hein",
+        "name": "Klaus Maier-Hein"
+      },
+      {
+        "given": "Anne L.",
+        "family": "Martel",
+        "name": "Anne L. Martel"
+      },
+      {
+        "given": "Peter",
+        "family": "Mattson",
+        "name": "Peter Mattson"
+      },
+      {
+        "given": "Erik",
+        "family": "Meijering",
+        "name": "Erik Meijering"
+      },
+      {
+        "given": "Bjoern",
+        "family": "Menze",
+        "name": "Bjoern Menze"
+      },
+      {
+        "given": "Karel G. M.",
+        "family": "Moons",
+        "name": "Karel G. M. Moons"
+      },
+      {
+        "given": "Henning",
+        "family": "Müller",
+        "name": "Henning Müller"
+      },
+      {
+        "given": "Brennan",
+        "family": "Nichyporuk",
+        "name": "Brennan Nichyporuk"
+      },
+      {
+        "given": "Felix",
+        "family": "Nickel",
+        "name": "Felix Nickel"
+      },
+      {
+        "given": "Jens",
+        "family": "Petersen",
+        "name": "Jens Petersen"
+      },
+      {
+        "given": "Nasir",
+        "family": "Rajpoot",
+        "name": "Nasir Rajpoot"
+      },
+      {
+        "given": "Nicola",
+        "family": "Rieke",
+        "name": "Nicola Rieke"
+      },
+      {
+        "given": "Julio",
+        "family": "Saez-Rodriguez",
+        "name": "Julio Saez-Rodriguez"
+      },
+      {
+        "given": "Clara I.",
+        "family": "Sánchez",
+        "name": "Clara I. Sánchez"
+      },
+      {
+        "given": "Shravya",
+        "family": "Shetty",
+        "name": "Shravya Shetty"
+      },
+      {
+        "given": "Maarten",
+        "family": "van Smeden",
+        "name": "Maarten van Smeden"
+      },
+      {
+        "given": "Ronald M.",
+        "family": "Summers",
+        "name": "Ronald M. Summers"
+      },
+      {
+        "given": "Abdel A.",
+        "family": "Taha",
+        "name": "Abdel A. Taha"
+      },
+      {
+        "given": "Aleksei",
+        "family": "Tiulpin",
+        "name": "Aleksei Tiulpin"
+      },
+      {
+        "given": "Sotirios A.",
+        "family": "Tsaftaris",
+        "name": "Sotirios A. Tsaftaris"
+      },
+      {
+        "given": "Ben",
+        "family": "Van Calster",
+        "name": "Ben Van Calster"
+      },
+      {
+        "given": "Gaël",
+        "family": "Varoquaux",
+        "name": "Gaël Varoquaux"
+      },
+      {
+        "given": "Paul F.",
+        "family": "Jäger",
+        "name": "Paul F. Jäger"
+      }
+    ],
+    "year": 2024,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:45.544114+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Nature Methods"
+      ],
+      "volume": "21",
+      "issue": "2",
+      "page": "195-212",
+      "article-number": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            2,
+            12
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ]
+    }
+  },
+  "picon2025": {
+    "key": "picon2025",
+    "DOI": "10.1016/j.atech.2024.100761",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1016/j.atech.2024.100761",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1016/j.atech.2024.100761",
+    "title": "Taxonomic hierarchical loss function for enhanced crop and weed phenotyping in multi-task semantic segmentation",
+    "authors": [
+      {
+        "given": "Artzai",
+        "family": "Picon",
+        "name": "Artzai Picon"
+      },
+      {
+        "given": "Daniel",
+        "family": "Mugica",
+        "name": "Daniel Mugica"
+      },
+      {
+        "given": "Itziar",
+        "family": "Eguskiza",
+        "name": "Itziar Eguskiza"
+      },
+      {
+        "given": "Arantza",
+        "family": "Bereciartua-Perez",
+        "name": "Arantza Bereciartua-Perez"
+      },
+      {
+        "given": "Javier",
+        "family": "Romero",
+        "name": "Javier Romero"
+      },
+      {
+        "given": "Carlos Javier",
+        "family": "Jimenez",
+        "name": "Carlos Javier Jimenez"
+      },
+      {
+        "given": "Christian",
+        "family": "Klukas",
+        "name": "Christian Klukas"
+      },
+      {
+        "given": "Laura",
+        "family": "Gomez-Zamanillo",
+        "name": "Laura Gomez-Zamanillo"
+      },
+      {
+        "given": "Till",
+        "family": "Eggers",
+        "name": "Till Eggers"
+      },
+      {
+        "given": "Ramon",
+        "family": "Navarra-Mestre",
+        "name": "Ramon Navarra-Mestre"
+      }
+    ],
+    "year": 2025,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:41.352449+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Smart Agricultural Technology"
+      ],
+      "volume": "10",
+      "issue": null,
+      "page": "100761",
+      "article-number": "100761",
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            3
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2025-03-01T00:00:00Z",
+            "timestamp": 1740787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2025-03-01T00:00:00Z",
+            "timestamp": 1740787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                12,
+                27
+              ]
+            ],
+            "date-time": "2024-12-27T00:00:00Z",
+            "timestamp": 1735257600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    }
+  },
+  "rootnav2013": {
+    "key": "rootnav2013",
+    "DOI": "10.1104/pp.113.221531",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1104/pp.113.221531",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1104/pp.113.221531",
+    "title": "RootNav: Navigating Images of Complex Root Architectures    ",
+    "authors": [
+      {
+        "given": "Michael P.",
+        "family": "Pound",
+        "name": "Michael P. Pound"
+      },
+      {
+        "given": "Andrew P.",
+        "family": "French",
+        "name": "Andrew P. French"
+      },
+      {
+        "given": "Jonathan A.",
+        "family": "Atkinson",
+        "name": "Jonathan A. Atkinson"
+      },
+      {
+        "given": "Darren M.",
+        "family": "Wells",
+        "name": "Darren M. Wells"
+      },
+      {
+        "given": "Malcolm J.",
+        "family": "Bennett",
+        "name": "Malcolm J. Bennett"
+      },
+      {
+        "given": "Tony",
+        "family": "Pridmore",
+        "name": "Tony Pridmore"
+      }
+    ],
+    "year": 2013,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:36.200656+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Plant Physiology"
+      ],
+      "volume": "162",
+      "issue": "4",
+      "page": "1802-1814",
+      "article-number": null,
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            6,
+            13
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2013,
+            7,
+            31
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2013,
+            6,
+            13
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                6,
+                13
+              ]
+            ],
+            "date-time": "2013-06-13T00:00:00Z",
+            "timestamp": 1371081600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model"
+        }
+      ]
+    }
+  },
+  "pitfalls2024": {
+    "key": "pitfalls2024",
+    "DOI": "10.1038/s41592-023-02150-0",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1038/s41592-023-02150-0",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1038/s41592-023-02150-0",
+    "title": "Understanding metric-related pitfalls in image analysis validation",
+    "authors": [
+      {
+        "given": "Annika",
+        "family": "Reinke",
+        "name": "Annika Reinke"
+      },
+      {
+        "given": "Minu D.",
+        "family": "Tizabi",
+        "name": "Minu D. Tizabi"
+      },
+      {
+        "given": "Michael",
+        "family": "Baumgartner",
+        "name": "Michael Baumgartner"
+      },
+      {
+        "given": "Matthias",
+        "family": "Eisenmann",
+        "name": "Matthias Eisenmann"
+      },
+      {
+        "given": "Doreen",
+        "family": "Heckmann-Nötzel",
+        "name": "Doreen Heckmann-Nötzel"
+      },
+      {
+        "given": "A. Emre",
+        "family": "Kavur",
+        "name": "A. Emre Kavur"
+      },
+      {
+        "given": "Tim",
+        "family": "Rädsch",
+        "name": "Tim Rädsch"
+      },
+      {
+        "given": "Carole H.",
+        "family": "Sudre",
+        "name": "Carole H. Sudre"
+      },
+      {
+        "given": "Laura",
+        "family": "Acion",
+        "name": "Laura Acion"
+      },
+      {
+        "given": "Michela",
+        "family": "Antonelli",
+        "name": "Michela Antonelli"
+      },
+      {
+        "given": "Tal",
+        "family": "Arbel",
+        "name": "Tal Arbel"
+      },
+      {
+        "given": "Spyridon",
+        "family": "Bakas",
+        "name": "Spyridon Bakas"
+      },
+      {
+        "given": "Arriel",
+        "family": "Benis",
+        "name": "Arriel Benis"
+      },
+      {
+        "given": "Florian",
+        "family": "Buettner",
+        "name": "Florian Buettner"
+      },
+      {
+        "given": "M. Jorge",
+        "family": "Cardoso",
+        "name": "M. Jorge Cardoso"
+      },
+      {
+        "given": "Veronika",
+        "family": "Cheplygina",
+        "name": "Veronika Cheplygina"
+      },
+      {
+        "given": "Jianxu",
+        "family": "Chen",
+        "name": "Jianxu Chen"
+      },
+      {
+        "given": "Evangelia",
+        "family": "Christodoulou",
+        "name": "Evangelia Christodoulou"
+      },
+      {
+        "given": "Beth A.",
+        "family": "Cimini",
+        "name": "Beth A. Cimini"
+      },
+      {
+        "given": "Keyvan",
+        "family": "Farahani",
+        "name": "Keyvan Farahani"
+      },
+      {
+        "given": "Luciana",
+        "family": "Ferrer",
+        "name": "Luciana Ferrer"
+      },
+      {
+        "given": "Adrian",
+        "family": "Galdran",
+        "name": "Adrian Galdran"
+      },
+      {
+        "given": "Bram",
+        "family": "van Ginneken",
+        "name": "Bram van Ginneken"
+      },
+      {
+        "given": "Ben",
+        "family": "Glocker",
+        "name": "Ben Glocker"
+      },
+      {
+        "given": "Patrick",
+        "family": "Godau",
+        "name": "Patrick Godau"
+      },
+      {
+        "given": "Daniel A.",
+        "family": "Hashimoto",
+        "name": "Daniel A. Hashimoto"
+      },
+      {
+        "given": "Michael M.",
+        "family": "Hoffman",
+        "name": "Michael M. Hoffman"
+      },
+      {
+        "given": "Merel",
+        "family": "Huisman",
+        "name": "Merel Huisman"
+      },
+      {
+        "given": "Fabian",
+        "family": "Isensee",
+        "name": "Fabian Isensee"
+      },
+      {
+        "given": "Pierre",
+        "family": "Jannin",
+        "name": "Pierre Jannin"
+      },
+      {
+        "given": "Charles E.",
+        "family": "Kahn",
+        "name": "Charles E. Kahn"
+      },
+      {
+        "given": "Dagmar",
+        "family": "Kainmueller",
+        "name": "Dagmar Kainmueller"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Kainz",
+        "name": "Bernhard Kainz"
+      },
+      {
+        "given": "Alexandros",
+        "family": "Karargyris",
+        "name": "Alexandros Karargyris"
+      },
+      {
+        "given": "Jens",
+        "family": "Kleesiek",
+        "name": "Jens Kleesiek"
+      },
+      {
+        "given": "Florian",
+        "family": "Kofler",
+        "name": "Florian Kofler"
+      },
+      {
+        "given": "Thijs",
+        "family": "Kooi",
+        "name": "Thijs Kooi"
+      },
+      {
+        "given": "Annette",
+        "family": "Kopp-Schneider",
+        "name": "Annette Kopp-Schneider"
+      },
+      {
+        "given": "Michal",
+        "family": "Kozubek",
+        "name": "Michal Kozubek"
+      },
+      {
+        "given": "Anna",
+        "family": "Kreshuk",
+        "name": "Anna Kreshuk"
+      },
+      {
+        "given": "Tahsin",
+        "family": "Kurc",
+        "name": "Tahsin Kurc"
+      },
+      {
+        "given": "Bennett A.",
+        "family": "Landman",
+        "name": "Bennett A. Landman"
+      },
+      {
+        "given": "Geert",
+        "family": "Litjens",
+        "name": "Geert Litjens"
+      },
+      {
+        "given": "Amin",
+        "family": "Madani",
+        "name": "Amin Madani"
+      },
+      {
+        "given": "Klaus",
+        "family": "Maier-Hein",
+        "name": "Klaus Maier-Hein"
+      },
+      {
+        "given": "Anne L.",
+        "family": "Martel",
+        "name": "Anne L. Martel"
+      },
+      {
+        "given": "Erik",
+        "family": "Meijering",
+        "name": "Erik Meijering"
+      },
+      {
+        "given": "Bjoern",
+        "family": "Menze",
+        "name": "Bjoern Menze"
+      },
+      {
+        "given": "Karel G. M.",
+        "family": "Moons",
+        "name": "Karel G. M. Moons"
+      },
+      {
+        "given": "Henning",
+        "family": "Müller",
+        "name": "Henning Müller"
+      },
+      {
+        "given": "Brennan",
+        "family": "Nichyporuk",
+        "name": "Brennan Nichyporuk"
+      },
+      {
+        "given": "Felix",
+        "family": "Nickel",
+        "name": "Felix Nickel"
+      },
+      {
+        "given": "Jens",
+        "family": "Petersen",
+        "name": "Jens Petersen"
+      },
+      {
+        "given": "Susanne M.",
+        "family": "Rafelski",
+        "name": "Susanne M. Rafelski"
+      },
+      {
+        "given": "Nasir",
+        "family": "Rajpoot",
+        "name": "Nasir Rajpoot"
+      },
+      {
+        "given": "Mauricio",
+        "family": "Reyes",
+        "name": "Mauricio Reyes"
+      },
+      {
+        "given": "Michael A.",
+        "family": "Riegler",
+        "name": "Michael A. Riegler"
+      },
+      {
+        "given": "Nicola",
+        "family": "Rieke",
+        "name": "Nicola Rieke"
+      },
+      {
+        "given": "Julio",
+        "family": "Saez-Rodriguez",
+        "name": "Julio Saez-Rodriguez"
+      },
+      {
+        "given": "Clara I.",
+        "family": "Sánchez",
+        "name": "Clara I. Sánchez"
+      },
+      {
+        "given": "Shravya",
+        "family": "Shetty",
+        "name": "Shravya Shetty"
+      },
+      {
+        "given": "Ronald M.",
+        "family": "Summers",
+        "name": "Ronald M. Summers"
+      },
+      {
+        "given": "Abdel A.",
+        "family": "Taha",
+        "name": "Abdel A. Taha"
+      },
+      {
+        "given": "Aleksei",
+        "family": "Tiulpin",
+        "name": "Aleksei Tiulpin"
+      },
+      {
+        "given": "Sotirios A.",
+        "family": "Tsaftaris",
+        "name": "Sotirios A. Tsaftaris"
+      },
+      {
+        "given": "Ben",
+        "family": "Van Calster",
+        "name": "Ben Van Calster"
+      },
+      {
+        "given": "Gaël",
+        "family": "Varoquaux",
+        "name": "Gaël Varoquaux"
+      },
+      {
+        "given": "Ziv R.",
+        "family": "Yaniv",
+        "name": "Ziv R. Yaniv"
+      },
+      {
+        "given": "Paul F.",
+        "family": "Jäger",
+        "name": "Paul F. Jäger"
+      },
+      {
+        "given": "Lena",
+        "family": "Maier-Hein",
+        "name": "Lena Maier-Hein"
+      }
+    ],
+    "year": 2024,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:45.961743+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Nature Methods"
+      ],
+      "volume": "21",
+      "issue": "2",
+      "page": "182-194",
+      "article-number": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            2,
+            12
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ]
+    }
+  },
+  "planttransfer2018": {
+    "key": "planttransfer2018",
+    "DOI": "10.5220/0006576303320339",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.5220/0006576303320339",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.5220/0006576303320339",
+    "title": "Two-step Transfer Learning for Semantic Plant Segmentation",
+    "authors": [
+      {
+        "given": "Shunsuke",
+        "family": "Sakurai",
+        "name": "Shunsuke Sakurai"
+      },
+      {
+        "given": "Hideaki",
+        "family": "Uchiyama",
+        "name": "Hideaki Uchiyama"
+      },
+      {
+        "given": "Atsushi",
+        "family": "Shimada",
+        "name": "Atsushi Shimada"
+      },
+      {
+        "given": "Daisaku",
+        "family": "Arita",
+        "name": "Daisaku Arita"
+      },
+      {
+        "given": "Rin-ichiro",
+        "family": "Taniguchi",
+        "name": "Rin-ichiro Taniguchi"
+      }
+    ],
+    "year": 2018,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:47.694292+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Proceedings of the 7th International Conference on Pattern Recognition Applications and Methods"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": "332-339",
+      "article-number": null,
+      "publisher": "SCITEPRESS - Science and Technology Publications",
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "published-online": null,
+      "license": null
+    }
+  },
+  "rootcomparison2026": {
+    "key": "rootcomparison2026",
+    "DOI": "10.1186/s13007-026-01533-6",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1186/s13007-026-01533-6",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1186/s13007-026-01533-6",
+    "title": "A systematic comparison of transformers and ConvNets for root segmentation across nine datasets",
+    "authors": [
+      {
+        "given": "Abraham George",
+        "family": "Smith",
+        "name": "Abraham George Smith"
+      },
+      {
+        "given": "Sotiris",
+        "family": "Lamprinidis",
+        "name": "Sotiris Lamprinidis"
+      },
+      {
+        "given": "Anand",
+        "family": "Seethepalli",
+        "name": "Anand Seethepalli"
+      },
+      {
+        "given": "Larry M.",
+        "family": "York",
+        "name": "Larry M. York"
+      },
+      {
+        "given": "Eusun",
+        "family": "Han",
+        "name": "Eusun Han"
+      },
+      {
+        "given": "Patrick",
+        "family": "Möhl",
+        "name": "Patrick Möhl"
+      },
+      {
+        "given": "Kyriaki",
+        "family": "Boulata",
+        "name": "Kyriaki Boulata"
+      },
+      {
+        "given": "Kristian",
+        "family": "Thorup-Kristensen",
+        "name": "Kristian Thorup-Kristensen"
+      },
+      {
+        "given": "Jens",
+        "family": "Petersen",
+        "name": "Jens Petersen"
+      }
+    ],
+    "year": 2026,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:36.756871+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Plant Methods"
+      ],
+      "volume": "22",
+      "issue": "1",
+      "page": null,
+      "article-number": "52",
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            20
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            20
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                20
+              ]
+            ],
+            "date-time": "2026-04-20T00:00:00Z",
+            "timestamp": 1776643200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                2
+              ]
+            ],
+            "date-time": "2026-06-02T00:00:00Z",
+            "timestamp": 1780358400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 43,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ]
+    }
+  },
+  "rootfoundation2026": {
+    "key": "rootfoundation2026",
+    "DOI": "10.64898/2026.05.14.725129",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.64898/2026.05.14.725129",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.64898/2026.05.14.725129",
+    "title": "A Root Foundation Model for Zero-Shot Segmentation",
+    "authors": [
+      {
+        "given": "Abraham George",
+        "family": "Smith",
+        "name": "Abraham George Smith"
+      },
+      {
+        "given": "Sotiris",
+        "family": "Lamprinidis",
+        "name": "Sotiris Lamprinidis"
+      },
+      {
+        "given": "Agata",
+        "family": "Wlaszczyk",
+        "name": "Agata Wlaszczyk"
+      },
+      {
+        "given": "Jens",
+        "family": "Petersen",
+        "name": "Jens Petersen"
+      }
+    ],
+    "year": 2026,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:39.307242+00:00",
+    "registry_metadata": {
+      "container-title": [],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "article-number": null,
+      "publisher": "openRxiv",
+      "type": "posted-content",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                18
+              ]
+            ],
+            "date-time": "2026-05-18T00:00:00Z",
+            "timestamp": 1779062400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    "publication_status": "PREPRINT"
+  },
+  "groupnorm2018": {
+    "key": "groupnorm2018",
+    "DOI": "10.1007/978-3-030-01261-8_1",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1007/978-3-030-01261-8_1",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1007/978-3-030-01261-8_1",
+    "title": "Group Normalization",
+    "authors": [
+      {
+        "given": "Yuxin",
+        "family": "Wu",
+        "name": "Yuxin Wu"
+      },
+      {
+        "given": "Kaiming",
+        "family": "He",
+        "name": "Kaiming He"
+      }
+    ],
+    "year": 2018,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:43.302600+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "Lecture Notes in Computer Science",
+        "Computer Vision – ECCV 2018"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": "3-19",
+      "article-number": null,
+      "publisher": "Springer International Publishing",
+      "type": "book-chapter",
+      "published": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            6
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2018-01-01T00:00:00Z",
+            "timestamp": 1514764800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2018-01-01T00:00:00Z",
+            "timestamp": 1514764800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ]
+    }
+  },
+  "rootnav2019": {
+    "key": "rootnav2019",
+    "DOI": "10.1093/gigascience/giz123",
+    "attempts": [
+      {
+        "registry": "Crossref",
+        "source_url": "https://api.crossref.org/works/10.1093/gigascience/giz123",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.crossref.org/works/10.1093/gigascience/giz123",
+    "title": "RootNav 2.0: Deep learning for automatic navigation of complex plant root architectures",
+    "authors": [
+      {
+        "given": "Robail",
+        "family": "Yasrab",
+        "name": "Robail Yasrab"
+      },
+      {
+        "given": "Jonathan A",
+        "family": "Atkinson",
+        "name": "Jonathan A Atkinson"
+      },
+      {
+        "given": "Darren M",
+        "family": "Wells",
+        "name": "Darren M Wells"
+      },
+      {
+        "given": "Andrew P",
+        "family": "French",
+        "name": "Andrew P French"
+      },
+      {
+        "given": "Tony P",
+        "family": "Pridmore",
+        "name": "Tony P Pridmore"
+      },
+      {
+        "given": "Michael P",
+        "family": "Pound",
+        "name": "Michael P Pound"
+      }
+    ],
+    "year": 2019,
+    "registry": "Crossref",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live Crossref record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:35.921323+00:00",
+    "registry_metadata": {
+      "container-title": [
+        "GigaScience"
+      ],
+      "volume": "8",
+      "issue": "11",
+      "page": null,
+      "article-number": "giz123",
+      "publisher": "Oxford University Press (OUP)",
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            11,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2019,
+            11,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            11,
+            8
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                11,
+                8
+              ]
+            ],
+            "date-time": "2019-11-08T00:00:00Z",
+            "timestamp": 1573171200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 7,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  },
+  "rootnavdata2019": {
+    "key": "rootnavdata2019",
+    "DOI": "10.5524/100651",
+    "attempts": [
+      {
+        "registry": "DataCite",
+        "source_url": "https://api.datacite.org/dois/10.5524/100651",
+        "http_status": 200
+      }
+    ],
+    "verification_status": "live_registry_verified",
+    "source_url": "https://api.datacite.org/dois/10.5524/100651",
+    "title": "Supporting data for \"RootNav 2.0: Deep Learning for Automatic Navigation of Complex Plant Root Architectures\"",
+    "authors": [
+      {
+        "given": "Robail",
+        "family": "Yasrab",
+        "name": "Yasrab, Robail"
+      },
+      {
+        "given": "Jonathan, A",
+        "family": "Atkinson",
+        "name": "Atkinson, Jonathan, A"
+      },
+      {
+        "given": "Darren, M",
+        "family": "Wells",
+        "name": "Wells, Darren, M"
+      },
+      {
+        "given": "Andrew, P",
+        "family": "French",
+        "name": "French, Andrew, P"
+      },
+      {
+        "given": "Tony, P",
+        "family": "Pridmore",
+        "name": "Pridmore, Tony, P"
+      },
+      {
+        "given": "Michael, P",
+        "family": "Pound",
+        "name": "Pound, Michael, P"
+      }
+    ],
+    "year": 2019,
+    "registry": "DataCite",
+    "verification_basis": "Title, complete author list, publication year and exact DOI read from the successful live DataCite record; registry year retained pending version/date reconciliation.",
+    "retrieved_at_utc": "2026-12-20T11:06:38.505013+00:00",
+    "registry_metadata": {
+      "publisher": "GigaScience Database",
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "GigaDB Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "rightsList": [
+        {
+          "lang": "en",
+          "rights": "Creative Commons Zero v1.0 Universal",
+          "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0-1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "url": "http://gigadb.org/dataset/100651",
+      "descriptions": [
+        {
+          "lang": "en-US",
+          "description": "We present a new image analysis approach that provides fully-automatic extraction of complex root system architectures from a range of plant species in varied imaging setups. Driven by modern deep-learning approaches, RootNav 2.0 replaces previously manual and semi-automatic feature extraction with an extremely deep multi-task Convolutional Neural Network architecture. The network has been designed to explicitly combine local pixel information with global scene information in order to accurately segment small root features across high-resolution images. In addition, the network simultaneously locates seeds, and rst and second order root tips to drive a search algorithm seeking optimal paths throughout the image, extracting accurate architectures without user interaction. The proposed method is evaluated on images of wheat (Triticum aestivum L.) from a seedling assay. The results are compared with semi-automatic analysis via the original RootNav tool, demonstrating comparable accuracy, with a 10-fold increase in speed. We then demonstrate the ability of the network to adapt to di erent plant species via transfer learning, o ering similar accuracy when transferred to an Arabidopsis thaliana plate assay. We transfer for a nal time to images of Brassica napus from a hydroponic assay, and still demonstrate good accuracy despite many fewer training images. The tool outputs root architectures in the widely accepted RSML standard, for which numerous analysis packages exist (http://rootsystemml.github.io/), as well as segmentation masks compatible with other automated measurement tools.",
+          "descriptionType": "Abstract"
+        }
+      ]
+    },
+    "licence_status": "Current DataCite rightsList independently checked: CC0-1.0 at deposit level. Local archive association and tomato permissions still require author confirmation.",
+    "licence_evidence": "evidence/dataset_registry_check.json"
+  }
+}

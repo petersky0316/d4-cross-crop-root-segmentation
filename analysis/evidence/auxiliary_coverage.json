@@ -1,0 +1,1143 @@
+{
+  "data_root": "<PROJECT_ROOT>/3863d200/datasets/d4",
+  "output_directory": "<PROJECT_ROOT>/3863d200/d4_submission/evidence",
+  "interpreter": "<CONDA_ROOT>/envs/pheno/bin/python",
+  "cpu_only": true,
+  "training_called": false,
+  "inference_called": false,
+  "input_hashes_unchanged": true,
+  "data_sources": {
+    "<PROJECT_ROOT>/3863d200/datasets/d4/gate.py": "be12a6fdc2ca2ff19c569cd010dd9f8a8da62912c4b1243881e89f672e994ccd",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/ablation_report.py": "0a8f059ab4bcc5dcdef5253f989a0b66c2358a0846eb53a711f0cefbf9bf05ec",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/logs/m2.log": "91a2757a8548debafc7dd9488c29f091ade3526d311e0eff067c795569c763ff",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/logs/m3_loboA.log": "f10c4eb6430e6e4eac3e04ef41897af8b87c77c1e63dc490e32c5c4ea4766f72",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/logs/m3_loboB.log": "6ce24e0d6ee2b91f5e0f9c551d0ca7fe2eda4e14d222c1aa908b1c0614e5fd0d",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/logs/m3_loboC.log": "dc6c6e6d1251b566d778955c00047ac3933e2d4bbc6430685c3569e9f4298162",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/logs/m3_loboD.log": "80ee29b86e8cc64a446e787e83f6001280ae24539fda2ef3d0d6364a2ae9260b",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/logs/m3_rapeseed.log": "71ffedb9d5b2542f985f95ce25a4bb2b4d5f66dd9123f9194b4f8c2d5da77082",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/logs/m3_tomato.log": "3e2bdb198bd4e2ec712215f7e654fd6ed3cdd9841038cd266193d18b92c571da",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s0/config.json": "7a14270f506439016be9e37e442bae0a192d3eb5ab68e1f96825df9f3285a604",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s0/config.json": "0f08478cf5dae100728a233f3ab495705c4c566c067058381ec3ac82c1c6d9d7",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s0/eval_test_per_img.json": "56fb29680e878732ab14fe2b4bba4b82563b7464f63eb9ff3cb0443725ef2807",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s0/eval_test.json": "f9390649e37a389e5fb97f3556db297973a6b9ab0a7248cd5db1fdc3d48c261a",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s0/eval_test_per_img.json": "898ee8431b3076fce300f8676ee3f50094b24c0327d541b306154c0310e6db36",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s0/eval_test.json": "7ff4d90a71c5073a8ed74c1f071a41fc4a83783412c0ea270b1f2fc1c7ee8686",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s0/eval_source.json": "94d3a719cf2abffce208c409c46fac14a3df1a54c1cf6718b385611f583d44ea",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s0/eval_source.json": "a8ac8d7ffba744e3e000e630ccbe39ee87331fea412d4f500a115f192345cfdc",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s1/config.json": "9df74a5987274fdc79e16dace8f291141812a73b862cb7a68f79a3cea287de13",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s1/eval_test_per_img.json": "4bece9a7901e259b2a46d3f456b798643a0bebb45a6a7553fd07cb136f7246a5",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s1/eval_test.json": "7e8dcb9678eeae1561f9e5d5d7c8d6aaf10663e4e295216edc1623a126e3ab12",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s1/eval_source.json": "b57449701685ae013f98842c60e4eca27b5df0480a8a70c6b063aa57e600950f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s2/config.json": "4312bb3240c903ad199d090f430a4d9b7c8626511fa34fd48b181a18320604bc",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s2/config.json": "59e0d61bad25bdaa230e83bb2ab9df11f88502b21cd7b7a294db4a4d39c7ed1c",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s2/eval_test_per_img.json": "4a7c78cb78aea118d8f3a94bb72ccb44da3cb03adf5a58f8c408ab2824734b1a",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s2/eval_test.json": "bb0ed3608e7b37d0a627d0f26e99b6663563d02f887600d60d307a5b42fe30db",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s2/eval_test_per_img.json": "534004509ca44d0105727a179d4750df9bc4cd105e7962403b4f178784c45463",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s2/eval_test.json": "aadad907d64ab2c00e6808cd9a04cafb353b191a4f5c5d5f25d87c923d61b226",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNoReplay_g40_s2/eval_source.json": "bb6641905539c1b6c2425eb2c629e4119f419358c3184dfda71d4a459ec933e7",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s2/eval_source.json": "db087a3d50813e7653ca88022a6955246cbdbfe5489e1bace5ea1d6f0ac41710",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s0/config.json": "05ecb45646753c4ce4255b556e783c224b7230c17f7d921ace9e6a7d9cd0396e",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s0/eval_test_per_img.json": "49d0e8fa799f99b9edd75f86761a75327fb10d4c0872771dd44a8e3c29275a18",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s0/eval_test.json": "0dc7538197da283fcc237655a1e94db585b665e68742ef1059ab8ea5b1d60396",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s0/eval_source.json": "48cb5ed107889ab398c7c1f20865c0a8d0ca0375d02203780ddbd8e53981941b",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1/config.json": "c8215dbe5c47b36dadb2a731c1b260e07dede889c8c5425a26915aceb08a29c9",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1/eval_test_per_img.json": "b5e32f8941da1b33b648b4fe835cf8508cac70364c65f413a991f6cb82b0426a",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1/eval_test.json": "a01075a968988ad68b797cb61e083f8318c3d5fdbf7aeb0312108a4504860b32",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1/eval_source.json": "908114f3fb35b993608ffcfa84135102b31ef072d95f45d600f668b8d74ba367",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1t1/config.json": "6102929894b9d8b22d348d1516c2a216a4a34dd2bb7b7fd651e4ec0d162d71e2",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s1/config.json": "44faf69a31bdca87b0797102457380a0933dbb4d2bd519ea5c2dc37c1d93fcde",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1t1/eval_test_per_img.json": "7d13aab325970d7e0983c63ce808a7e16a54625dcbf8b55a06224cda33e92531",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1t1/eval_test.json": "86e783a5c57df248a6a8c11e4f5e958c5c7afabc2db5052638f9974a9e419358",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s1/eval_test_per_img.json": "9d0ef93e9c5617876179217bfef6057108e31f2d22e333bcb94ac92a73ed5fcb",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s1/eval_test.json": "a08c9f88dea35f13a644292bda7e3a685b6fa2dcb35af2f0391cff7edab66a20",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1t1/eval_source.json": "287a99295a86d3758f92fff68f54db5cc8e1b07bd48406baf316df1f6bda2674",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s1/eval_source.json": "d01e06eb6f48e0ea1f74a99f3a10cc5de3e1583d9fca223e362e8572846e6918",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s2t2/config.json": "037622f49ea9d1a03895f3b4f2016eb7164f9d222743160b39ef79c9fb17a891",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s2t2/eval_test_per_img.json": "10e7756d8e8f787d557278791c0f7260020923af36ef1bd5bc61eaaa9c0b1c9f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s2t2/eval_test.json": "05e7c642596ae584d492e4acc57c3d95d67c0ad22b121d835bb60b29ddabd3e6",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s2t2/eval_source.json": "2e9d9837962b32a0c876d57990c15fe789386c441695936cca19244f84541dbc",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s0/config.json": "7ecc1aa09fd5ec5aa6529308269c0dbd959e105507e6c85c61b0b97b8e52542f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s0/eval_test_per_img.json": "264cd3d363ae7109bad938cd2d1c98a2386fe667db00240ab54f010f835955b4",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s0/eval_test.json": "61f181935100a49af6e9e8782805ee61b11913b52d02d7661a6c309a9be47c9d",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s0/eval_source.json": "056e134a2aaca9cec9445ebea8279566e136c4a18c4c2fd822bb2475c31e7d73",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s1/config.json": "496e0cfe6ee4663c5639058f998fa87f3cf3ccfec95d04c24c2c4dca61491721",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s1/eval_test_per_img.json": "91f056492ffefb620cdb693ff77f4d25fc3344690375343cd2e9ea6ba51e1cf0",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s1/eval_test.json": "3fb4154e5f583cb1e690b670c267e90b1fb9c3f105408aa66fcbeaaeeb25ac00",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s1/eval_source.json": "412bd7c044ade6179aa84ae8c34d84332a279e7df2d5063a62b8552a32ed2365",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s2/config.json": "b61137f05d5e5d35775c1fd093d69707b6cbcf7a7e1d4f6d66a2249800837667",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s2/eval_test_per_img.json": "df6256b923a932f3a59476f563ec61ce976de1795e0343f785e533fabd4b351c",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s2/eval_test.json": "08a6a2d2061a69fae3a337a6ad5369e5e3cb1429200cbe836cbfa1c4042e2d3d",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s2/eval_source.json": "ca8d1952de4c40bd44597a7552db0a5d3dc0ebe1a34ddd507a92f24cd3cc85f1",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s0/config.json": "fa0e224eae575a4928e65c5760cd5dc1f9921f665c04819f6a72c397d745a1d0",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s0/eval_test_per_img.json": "d2679eb1d7b667981bdda93ded7fd2cdfede49a8de8f96491ecfc67b8e90acae",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s0/eval_test.json": "12fb4e6ecde7e817a8c63c6ec7cd072aca05031a675a61f806344395a089ea35",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s0/eval_source.json": "27ea77437606b656a615a20912a486e7255106886b13802250b7640fa90a9d55",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s1/config.json": "4cfe314b6514d28fa5006dc749a78e634220e73aec410946276cc70466b5b08d",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s1/eval_test_per_img.json": "c0437904c2b92b28b8b9ae40aaf8b09f94f7a06b0462141596a548ea227abb35",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s1/eval_test.json": "ee0534561da8e912ce6eed629b77e97337f92ef166497a1d91112d546ecea6d0",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s1/eval_source.json": "eea6d2f71da0e0db1497c8fc4535e1d36a25d29ec022e43dc8680c4b6584fab5",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s2/config.json": "09e44881f33995ce2bff513be0f089148bca3c55fb35853eb78be8392e9a6388",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s2/eval_test_per_img.json": "36e7f3d20923cf8e6e29ee8459bf733ab42711bdefa0a85b07d76520f972ecbb",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s2/eval_test.json": "0d61e7292c16d3ab9a9810505ccdbb66dd8421bc467721674bbe17fe02444fe1",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix44_g40_s2/eval_source.json": "7df830bd9d4afab790281378f430bb79804b5e1fc4f50ec8bf2cbefe56ee32a1",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s0/config.json": "ce432494c9c0d861c1178696f21f70162cc2ab4d7762ee8f8e7a69c6a0c45d18",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s0/eval_test_per_img.json": "94f741a86d31120f66458ad48698ba5a1bc160748c96efbd84df8472c465815b",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s0/eval_test.json": "fbf686249f6feff7bfadac11f415228979ceac5846042dde8da4d771217e9740",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s0/eval_source.json": "da4ebfdb64450fbaed65eacd730e338fa6bc8c556ff5b9bdb028cb1736b8a25f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1/config.json": "8e28ce2f1b9a8594c6fab0c42530164433738b80de0b2c39dd23d7d593d861f0",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1/eval_test_per_img.json": "861f7f5366ec97739ff8bf103ac9e2ccca638b4130085935dc5c6acf62339e29",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1/eval_test.json": "9504475b5751528dae19a942888a427255dd37015a494cc751aa7cb711097e1a",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1/eval_source.json": "84dcf6d86095a4d0538d73b38bbd3bb7bf84f4fbc287e327e916d89eb7e24290",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1t1/config.json": "33ec9b679a0e8d433be9e70d13f3321ba7d3a9b6583f7c1e43daa48448735355",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1t1/eval_test_per_img.json": "97ff33211534b61f0576d4f66447454693fa78afafb606d8f5717add74c6586f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1t1/eval_test.json": "10ad13ff34c511951518110216304bf57471a5237f3c373ae17cbbcbda4fc782",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1t1/eval_source.json": "d3ae74ae604db1efab3f17dd472ff145889f23184013981c1603ad665841b4bd",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s2/config.json": "2fc7e6c6bf2224adf90d34ed3ce1cd297a84ea80ada4bec40321a91e65b9487a",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s2/eval_test_per_img.json": "7a174864001e0e37ac1d0fd9ef7e41740d15384d67a050071d3271820dc89968",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s2/eval_test.json": "b741523540c52cc03502b630dabc3c6e07c7bdd49aa74e18285acc31a7ab2236",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s2/eval_source.json": "ce8f202eeabdbb34fc90a6a01710ce2ce71839d34c7d90c0f2cd90348fffb6bf",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s0/eval_test.final_per_img.json": "898ee8431b3076fce300f8676ee3f50094b24c0327d541b306154c0310e6db36",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s0/eval_test.final.json": "dfea2c15d95353f8c4cd2157dcd682a8c36aca09f72c1e24077c9c056a14f29f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s0/eval_source.final.json": "2cb1280cbcfb1638186c06bc964b58f4fac42443ac6446a24e0700bbafb8896c",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s2/eval_test.final_per_img.json": "534004509ca44d0105727a179d4750df9bc4cd105e7962403b4f178784c45463",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s2/eval_test.final.json": "5f12759d1e48c684a4affb970d867b5a2628978f15ea93917d76d688fcfb172a",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s2/eval_source.final.json": "c6e04c12d1d3b34f6188ccfa106b5daab44e15beaea1be69d7812e8a3c9406ad",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s0/eval_test.final_per_img.json": "fb677222b87d74fa6ef849d6de410b20d0c26818674d1b0011d5b529b4671d1f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s0/eval_test.final.json": "a489dcf3a28b2d995a499a0d97b85a08fcaff1d228677f1a637b05ecc162eb93",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s0/eval_source.final.json": "f84b38862f77b0859c24a01fa5cda8f107d3b8bb8b9894f242e80ee6b8856a27",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1t1/eval_test.final_per_img.json": "41a9100a8a66f219ac61fcb5a5c09ec85050adbfa522a4389203ce700e1512a9",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1t1/eval_test.final.json": "0cf4ea3ca7e3548147ba8767aea951184c3e3668ab3d4bce3280af25c60976aa",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s1/eval_test.final_per_img.json": "9d0ef93e9c5617876179217bfef6057108e31f2d22e333bcb94ac92a73ed5fcb",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s1/eval_test.final.json": "e47bbea875f591c8a0791d7fd73e2bef0014924066b29ab491de3e4ab7c2d0c1",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNohier_g40_s1t1/eval_source.final.json": "e8dac736186340e0d84886789e688fc500864cf410eb72a66e2655396d161ec3",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermix_g40_s1/eval_source.final.json": "a2f24dd71e0b7872bdba71b9ece38f1fcbb756c02c5bbf0a1509b980ff9b7cc5",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s0/eval_test.final_per_img.json": "e68faef4a1014a93eed1524d011bc51cd4b075f7c2869af11fc08607b1d60bba",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s0/eval_test.final.json": "32e1ae05232b19ba86bf3dc97dba69f5c032ef05f0e190e7d1ad5e2fd6ab54f7",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_abNos_g40_s0/eval_source.final.json": "56337501cac630f338f46b86f4a6b2a8c43ab879742f5bf087b6fada125bf0d4",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1t1/eval_test.final_per_img.json": "add776e92e051a05f3cb47909437db5c90aa5b7b326276d0dde8c2eaa70b6266",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1t1/eval_test.final.json": "0c7fa4d6e114dd8e586e1e447a6f1fc76e7dc23984bc804d99844adc45cf2857",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s1t1/eval_source.final.json": "1d7acaf60c4b6aa04f0265721e995e11cbe41527f28a67f4fcd65a30828933fc",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s2/eval_test.final_per_img.json": "1d08320ac142034253e031ee37699a58c47abb7e33c37464d5eab62a9cbcf04b",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s2/eval_test.final.json": "8c8e6086f3478aaf5a97ec455aa1444fdc9580526bdbc89546693fa58f15ef06",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m2_hiermixD_g40_s2/eval_source.final.json": "6f068c20652affe25a70d2011d3331a858efb0015591b44d4e70435f48955ab3",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/lobo_report.py": "4c5c8f4b44046b6d2e39dc094fc574876cadec0190ed190d2f376237387d15f7",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlA_coarsemix_g2_s0/eval_test.final_per_img.json": "b37690ac025cf88712538e2679ca9089f3249776e04881c3c4a0f9e43a73f3a9",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlA_coarsemix_g2_s0/eval_test.final.json": "3a5e6c8b39dd8d755a854d900e7fe36aaef5643b0935ea6b889684159f703892",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlA_hiermix_g2_s0/eval_test.final_per_img.json": "ee65885b43e27e342c195ec0913e2371a37e2040af6a688040285dcec92af20d",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlA_hiermix_g2_s0/eval_test.final.json": "3ebe9015679cbd5d997f0b731bc3c78745df128b188914b4b3d71b1b97098320",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlA_zeroshot_s0/eval_test.final_per_img.json": "0e0121527c411825c1d67979ecec4f3cd3c4ae8792f4c5d1421ef7cdfa2a9606",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlA_zeroshot_s0/eval_test.final.json": "6bc23f1aabe35dd86d6fa2295124357623ba46b537c54d667e2fbcc4fb9c446e",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlB_coarsemix_g2_s0/eval_test.final_per_img.json": "9716cafeba991ad7a3d2b006381a822b5c2ecb0838fa2d0e3e710d129f0f124a",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlB_coarsemix_g2_s0/eval_test.final.json": "3d8c3ebcb5343f429a8ca0a12c363088726f3bd5c0050f3ec4e14d67905282d3",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlB_hiermix_g2_s0/eval_test.final_per_img.json": "eabd336751170711342e6858b322fdadc053baa3966e0a71ea7b5ef68d492113",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlB_hiermix_g2_s0/eval_test.final.json": "d9425805a7a5a059b3b7d53b08bfac62c0c2bf9dcd3794d4bf92991775d3b0f5",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlB_zeroshot_s0/eval_test.final_per_img.json": "fbececcbd02e38fb91c19669b2ca9bb3920ed443b59ac841bb6548cef6e1e4af",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlB_zeroshot_s0/eval_test.final.json": "ab43683a44597e4aee6e2e3f8efbb7053c17732b5f1fd78d1142364af04f4adc",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlC_coarsemix_g2_s0/eval_test.final_per_img.json": "3e092dbabcf36484648b44d263ab6a952af3ba37539498801bb50180796191a9",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlC_coarsemix_g2_s0/eval_test.final.json": "bf2cf75c9ccbf0e772fd5c0c487ebf9149c1b17657c1d9c10aaeb5a88b1c20c4",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlC_hiermix_g2_s0/eval_test.final_per_img.json": "d85508ff6a276881b2cf77b378134c6f7d0904cc1d8781ad5d48337f94afa393",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlC_hiermix_g2_s0/eval_test.final.json": "3ae7280d3e29d92bb6d4079ba36256eb13c033e79b288b9851bc98686c1a3421",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlC_zeroshot_s0/eval_test.final_per_img.json": "e0322c214f2ff5ba89e21b1faa84dfbb6cf94aebda038c24e1406d9b6d49c325",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlC_zeroshot_s0/eval_test.final.json": "10916f9082caaaa07958b154500cdfc1f12c618a6266e7d864ced311303fbf3f",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlD_coarsemix_g2_s0/eval_test.final_per_img.json": "32aa329acda170911e84eb4b9816596a64849bcdd05df44796f78a8c6180ddaa",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlD_coarsemix_g2_s0/eval_test.final.json": "6adf27f0f714923ef7d52ca74fed7dfd17800721c616a743b4b1abff45479f49",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlD_hiermix_g2_s0/eval_test.final_per_img.json": "efc8a6ebab522a82d5f6eabe153457fcb0fc32bdedd1b939c2012e5bde74756d",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlD_hiermix_g2_s0/eval_test.final.json": "950da3ff5cef0c04e1717ac83a468ddcbd3929250a4456eef0df245272f5d2aa",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlD_zeroshot_s0/eval_test.final_per_img.json": "133fc494f31c552bc03fa23be9c553402cab6139a2c18e8396946737bbe74f2e",
+    "<PROJECT_ROOT>/3863d200/datasets/d4/runs/m3rlD_zeroshot_s0/eval_test.final.json": "e6ee507888f4d5add9c308547eeea83f2f804880814a646b011a4b0740df8a61"
+  },
+  "ablations": {
+    "best": {
+      "row_count": 102,
+      "status_counts": {
+        "estimable": 51,
+        "aggregate_only": 51,
+        "structural_no_head": 0,
+        "missing_artifact": 0,
+        "unreceipted": 0,
+        "endpoint_not_final": 0,
+        "no_reference": 0,
+        "missing_config": 0,
+        "insufficient_groups": 0,
+        "no_shared_images": 0,
+        "not_scheduled": 0
+      },
+      "families": {
+        "abNoReplay": {
+          "runs": [
+            {
+              "run": "m2_abNoReplay_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNoReplay_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNoReplay_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 3,
+          "distinct_recorded_seeds": [
+            0,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "abNohier": {
+          "runs": [
+            {
+              "run": "m2_abNohier_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNohier_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNohier_g40_s1t1",
+              "suffix": "s1t1",
+              "recorded_seed": 1,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNohier_g40_s2t2",
+              "suffix": "s2t2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 4,
+          "distinct_recorded_seeds": [
+            0,
+            1,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "abNos": {
+          "runs": [
+            {
+              "run": "m2_abNos_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNos_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNos_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 3,
+          "distinct_recorded_seeds": [
+            0,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "hiermix44": {
+          "runs": [
+            {
+              "run": "m2_hiermix44_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermix44_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermix44_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 3,
+          "distinct_recorded_seeds": [
+            0,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "hiermixD": {
+          "runs": [
+            {
+              "run": "m2_hiermixD_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermixD_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermixD_g40_s1t1",
+              "suffix": "s1t1",
+              "recorded_seed": 1,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": true
+            },
+            {
+              "run": "m2_hiermixD_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 4,
+          "distinct_recorded_seeds": [
+            0,
+            1,
+            2
+          ],
+          "suffix_mismatches": 1
+        }
+      },
+      "part_status_counts": {
+        "test": {
+          "estimable": 51,
+          "aggregate_only": 0,
+          "structural_no_head": 0,
+          "missing_artifact": 0,
+          "unreceipted": 0,
+          "endpoint_not_final": 0,
+          "no_reference": 0,
+          "missing_config": 0,
+          "insufficient_groups": 0,
+          "no_shared_images": 0,
+          "not_scheduled": 0
+        },
+        "source": {
+          "estimable": 0,
+          "aggregate_only": 51,
+          "structural_no_head": 0,
+          "missing_artifact": 0,
+          "unreceipted": 0,
+          "endpoint_not_final": 0,
+          "no_reference": 0,
+          "missing_config": 0,
+          "insufficient_groups": 0,
+          "no_shared_images": 0,
+          "not_scheduled": 0
+        }
+      },
+      "paired_run_count": 17,
+      "selfcheck": {
+        "cells_checked": 27,
+        "differences": 0,
+        "vacuous": false
+      },
+      "ledgers": {
+        "m2.log": {
+          "done": 211,
+          "admitted": 211,
+          "ckptfinal": 77,
+          "srcfinal": 40,
+          "inline_best": 0,
+          "inline_final": 0
+        },
+        "m3_loboA.log": {
+          "done": 3,
+          "admitted": 0,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_loboB.log": {
+          "done": 3,
+          "admitted": 0,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_loboC.log": {
+          "done": 3,
+          "admitted": 0,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_loboD.log": {
+          "done": 3,
+          "admitted": 0,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_rapeseed.log": {
+          "done": 21,
+          "admitted": 0,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 21
+        },
+        "m3_tomato.log": {
+          "done": 108,
+          "admitted": 54,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 54,
+          "inline_final": 54
+        }
+      },
+      "unreceipted_artifacts": [],
+      "endpoint_rejections": [],
+      "descriptive_test_tally": {
+        "coarse": {
+          "estimable": 17,
+          "positive_interval": 6,
+          "negative_interval": 6,
+          "interval_contains_zero": 5
+        },
+        "main": {
+          "estimable": 17,
+          "positive_interval": 6,
+          "negative_interval": 6,
+          "interval_contains_zero": 5
+        },
+        "lat": {
+          "estimable": 17,
+          "positive_interval": 8,
+          "negative_interval": 4,
+          "interval_contains_zero": 5
+        }
+      },
+      "capped_descriptive_test_tally": {
+        "coarse": {
+          "estimable": 16,
+          "positive_interval": 5,
+          "negative_interval": 6,
+          "interval_contains_zero": 5
+        },
+        "main": {
+          "estimable": 16,
+          "positive_interval": 5,
+          "negative_interval": 6,
+          "interval_contains_zero": 5
+        },
+        "lat": {
+          "estimable": 16,
+          "positive_interval": 8,
+          "negative_interval": 4,
+          "interval_contains_zero": 4
+        }
+      },
+      "cap_runs": [
+        "m2_hiermixD_g40_s1t1"
+      ]
+    },
+    "final": {
+      "row_count": 102,
+      "status_counts": {
+        "estimable": 15,
+        "aggregate_only": 6,
+        "structural_no_head": 0,
+        "missing_artifact": 72,
+        "unreceipted": 9,
+        "endpoint_not_final": 0,
+        "no_reference": 0,
+        "missing_config": 0,
+        "insufficient_groups": 0,
+        "no_shared_images": 0,
+        "not_scheduled": 0
+      },
+      "families": {
+        "abNoReplay": {
+          "runs": [
+            {
+              "run": "m2_abNoReplay_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNoReplay_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNoReplay_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 3,
+          "distinct_recorded_seeds": [
+            0,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "abNohier": {
+          "runs": [
+            {
+              "run": "m2_abNohier_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNohier_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNohier_g40_s1t1",
+              "suffix": "s1t1",
+              "recorded_seed": 1,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNohier_g40_s2t2",
+              "suffix": "s2t2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 4,
+          "distinct_recorded_seeds": [
+            0,
+            1,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "abNos": {
+          "runs": [
+            {
+              "run": "m2_abNos_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNos_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_abNos_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 3,
+          "distinct_recorded_seeds": [
+            0,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "hiermix44": {
+          "runs": [
+            {
+              "run": "m2_hiermix44_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermix44_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermix44_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 3,
+          "distinct_recorded_seeds": [
+            0,
+            2
+          ],
+          "suffix_mismatches": 1
+        },
+        "hiermixD": {
+          "runs": [
+            {
+              "run": "m2_hiermixD_g40_s0",
+              "suffix": "s0",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermixD_g40_s1",
+              "suffix": "s1",
+              "recorded_seed": 0,
+              "suffix_seed_mismatch": true,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            },
+            {
+              "run": "m2_hiermixD_g40_s1t1",
+              "suffix": "s1t1",
+              "recorded_seed": 1,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": true
+            },
+            {
+              "run": "m2_hiermixD_g40_s2",
+              "suffix": "s2",
+              "recorded_seed": 2,
+              "suffix_seed_mismatch": false,
+              "budget": 40,
+              "epochs": 100,
+              "cap_flag": false
+            }
+          ],
+          "run_count": 4,
+          "distinct_recorded_seeds": [
+            0,
+            1,
+            2
+          ],
+          "suffix_mismatches": 1
+        }
+      },
+      "part_status_counts": {
+        "test": {
+          "estimable": 15,
+          "aggregate_only": 0,
+          "structural_no_head": 0,
+          "missing_artifact": 36,
+          "unreceipted": 0,
+          "endpoint_not_final": 0,
+          "no_reference": 0,
+          "missing_config": 0,
+          "insufficient_groups": 0,
+          "no_shared_images": 0,
+          "not_scheduled": 0
+        },
+        "source": {
+          "estimable": 0,
+          "aggregate_only": 6,
+          "structural_no_head": 0,
+          "missing_artifact": 36,
+          "unreceipted": 9,
+          "endpoint_not_final": 0,
+          "no_reference": 0,
+          "missing_config": 0,
+          "insufficient_groups": 0,
+          "no_shared_images": 0,
+          "not_scheduled": 0
+        }
+      },
+      "paired_run_count": 17,
+      "selfcheck": {
+        "cells_checked": 27,
+        "differences": 0,
+        "vacuous": false
+      },
+      "ledgers": {
+        "m2.log": {
+          "done": 211,
+          "admitted": 211,
+          "ckptfinal": 77,
+          "srcfinal": 40,
+          "inline_best": 0,
+          "inline_final": 0
+        },
+        "m3_loboA.log": {
+          "done": 3,
+          "admitted": 3,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_loboB.log": {
+          "done": 3,
+          "admitted": 3,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_loboC.log": {
+          "done": 3,
+          "admitted": 3,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_loboD.log": {
+          "done": 3,
+          "admitted": 3,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 3
+        },
+        "m3_rapeseed.log": {
+          "done": 21,
+          "admitted": 21,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 0,
+          "inline_final": 21
+        },
+        "m3_tomato.log": {
+          "done": 108,
+          "admitted": 54,
+          "ckptfinal": 0,
+          "srcfinal": 0,
+          "inline_best": 54,
+          "inline_final": 54
+        }
+      },
+      "unreceipted_artifacts": [],
+      "endpoint_rejections": [],
+      "descriptive_test_tally": {
+        "coarse": {
+          "estimable": 5,
+          "positive_interval": 4,
+          "negative_interval": 1,
+          "interval_contains_zero": 0
+        },
+        "main": {
+          "estimable": 5,
+          "positive_interval": 4,
+          "negative_interval": 1,
+          "interval_contains_zero": 0
+        },
+        "lat": {
+          "estimable": 5,
+          "positive_interval": 1,
+          "negative_interval": 2,
+          "interval_contains_zero": 2
+        }
+      },
+      "capped_descriptive_test_tally": {
+        "coarse": {
+          "estimable": 4,
+          "positive_interval": 3,
+          "negative_interval": 1,
+          "interval_contains_zero": 0
+        },
+        "main": {
+          "estimable": 4,
+          "positive_interval": 3,
+          "negative_interval": 1,
+          "interval_contains_zero": 0
+        },
+        "lat": {
+          "estimable": 4,
+          "positive_interval": 1,
+          "negative_interval": 2,
+          "interval_contains_zero": 1
+        }
+      },
+      "cap_runs": [
+        "m2_hiermixD_g40_s1t1"
+      ]
+    }
+  },
+  "lobo": {
+    "row_count": 72,
+    "status_counts": {
+      "estimable": 48,
+      "aggregate_only": 0,
+      "structural_no_head": 24,
+      "missing_artifact": 0,
+      "unreceipted": 0,
+      "endpoint_not_final": 0,
+      "no_reference": 0,
+      "missing_config": 0,
+      "insufficient_groups": 0,
+      "no_shared_images": 0,
+      "not_scheduled": 0
+    },
+    "folds": {
+      "A": {
+        "test_batches": 1,
+        "observed_test_groups": [
+          "RAP|osr|A"
+        ],
+        "runs": {
+          "coarsemix": {
+            "run": "m3rlA_coarsemix_g2_s0",
+            "admitted": true,
+            "total_images": 27
+          },
+          "hiermix": {
+            "run": "m3rlA_hiermix_g2_s0",
+            "admitted": true,
+            "total_images": 27
+          },
+          "zeroshot": {
+            "run": "m3rlA_zeroshot_s0",
+            "admitted": true,
+            "total_images": 27
+          }
+        }
+      },
+      "B": {
+        "test_batches": 1,
+        "observed_test_groups": [
+          "RAP|osr|B"
+        ],
+        "runs": {
+          "coarsemix": {
+            "run": "m3rlB_coarsemix_g2_s0",
+            "admitted": true,
+            "total_images": 26
+          },
+          "hiermix": {
+            "run": "m3rlB_hiermix_g2_s0",
+            "admitted": true,
+            "total_images": 26
+          },
+          "zeroshot": {
+            "run": "m3rlB_zeroshot_s0",
+            "admitted": true,
+            "total_images": 26
+          }
+        }
+      },
+      "C": {
+        "test_batches": 1,
+        "observed_test_groups": [
+          "RAP|osr|C"
+        ],
+        "runs": {
+          "coarsemix": {
+            "run": "m3rlC_coarsemix_g2_s0",
+            "admitted": true,
+            "total_images": 26
+          },
+          "hiermix": {
+            "run": "m3rlC_hiermix_g2_s0",
+            "admitted": true,
+            "total_images": 26
+          },
+          "zeroshot": {
+            "run": "m3rlC_zeroshot_s0",
+            "admitted": true,
+            "total_images": 26
+          }
+        }
+      },
+      "D": {
+        "test_batches": 1,
+        "observed_test_groups": [
+          "RAP|osr|D"
+        ],
+        "runs": {
+          "coarsemix": {
+            "run": "m3rlD_coarsemix_g2_s0",
+            "admitted": true,
+            "total_images": 25
+          },
+          "hiermix": {
+            "run": "m3rlD_hiermix_g2_s0",
+            "admitted": true,
+            "total_images": 25
+          },
+          "zeroshot": {
+            "run": "m3rlD_zeroshot_s0",
+            "admitted": true,
+            "total_images": 25
+          }
+        }
+      }
+    },
+    "row_type_status_counts": {
+      "absolute": {
+        "estimable": 28,
+        "aggregate_only": 0,
+        "structural_no_head": 8,
+        "missing_artifact": 0,
+        "unreceipted": 0,
+        "endpoint_not_final": 0,
+        "no_reference": 0,
+        "missing_config": 0,
+        "insufficient_groups": 0,
+        "no_shared_images": 0,
+        "not_scheduled": 0
+      },
+      "paired": {
+        "estimable": 20,
+        "aggregate_only": 0,
+        "structural_no_head": 16,
+        "missing_artifact": 0,
+        "unreceipted": 0,
+        "endpoint_not_final": 0,
+        "no_reference": 0,
+        "missing_config": 0,
+        "insufficient_groups": 0,
+        "no_shared_images": 0,
+        "not_scheduled": 0
+      }
+    },
+    "pairs": [
+      [
+        "coarsemix",
+        "zeroshot"
+      ],
+      [
+        "hiermix",
+        "coarsemix"
+      ],
+      [
+        "hiermix",
+        "zeroshot"
+      ]
+    ],
+    "arms": [
+      "coarsemix",
+      "hiermix",
+      "zeroshot"
+    ],
+    "ledgers": {
+      "m2.log": {
+        "done": 211,
+        "admitted": 211,
+        "ckptfinal": 77,
+        "srcfinal": 40,
+        "inline_best": 0,
+        "inline_final": 0
+      },
+      "m3_loboA.log": {
+        "done": 3,
+        "admitted": 3,
+        "ckptfinal": 0,
+        "srcfinal": 0,
+        "inline_best": 0,
+        "inline_final": 3
+      },
+      "m3_loboB.log": {
+        "done": 3,
+        "admitted": 3,
+        "ckptfinal": 0,
+        "srcfinal": 0,
+        "inline_best": 0,
+        "inline_final": 3
+      },
+      "m3_loboC.log": {
+        "done": 3,
+        "admitted": 3,
+        "ckptfinal": 0,
+        "srcfinal": 0,
+        "inline_best": 0,
+        "inline_final": 3
+      },
+      "m3_loboD.log": {
+        "done": 3,
+        "admitted": 3,
+        "ckptfinal": 0,
+        "srcfinal": 0,
+        "inline_best": 0,
+        "inline_final": 3
+      },
+      "m3_rapeseed.log": {
+        "done": 21,
+        "admitted": 21,
+        "ckptfinal": 0,
+        "srcfinal": 0,
+        "inline_best": 0,
+        "inline_final": 21
+      },
+      "m3_tomato.log": {
+        "done": 108,
+        "admitted": 54,
+        "ckptfinal": 0,
+        "srcfinal": 0,
+        "inline_best": 54,
+        "inline_final": 54
+      }
+    },
+    "convention": "final",
+    "training_budget": 2,
+    "explanation": "Each fold tests exactly ONE batch. Means use admitted per-image values; paired differences use shared stems scored by both heads. Images are not independent test batches. No CI or significance label is exported."
+  },
+  "total_rows": {
+    "ablations": 204,
+    "folds": 72
+  },
+  "status_counts": {
+    "ablations": {
+      "estimable": 66,
+      "aggregate_only": 57,
+      "structural_no_head": 0,
+      "missing_artifact": 72,
+      "unreceipted": 9,
+      "endpoint_not_final": 0,
+      "no_reference": 0,
+      "missing_config": 0,
+      "insufficient_groups": 0,
+      "no_shared_images": 0,
+      "not_scheduled": 0
+    },
+    "folds": {
+      "estimable": 48,
+      "aggregate_only": 0,
+      "structural_no_head": 24,
+      "missing_artifact": 0,
+      "unreceipted": 0,
+      "endpoint_not_final": 0,
+      "no_reference": 0,
+      "missing_config": 0,
+      "insufficient_groups": 0,
+      "no_shared_images": 0,
+      "not_scheduled": 0
+    }
+  },
+  "api_provenance": {
+    "ablations": [
+      "ablation_report.dirs",
+      "ablation_report.cfg",
+      "ablation_report.ref_for",
+      "ablation_report.pair",
+      "ablation_report.src_leg",
+      "ablation_report.selfcheck"
+    ],
+    "folds": [
+      "lobo_report.name",
+      "lobo_report.imgs",
+      "lobo_report.vals"
+    ],
+    "admission": [
+      "gate.quotable",
+      "gate.gvals",
+      "gate.REC",
+      "gate.REC_BY_LOG"
+    ]
+  },
+  "explanation": "Exports read existing configs, JSON evaluations and gate-admitted DONE ledgers only. Gate environment bindings precede imports and explicit gate/reporter reloads for each convention. Run-family names are unchanged; config_arm separately preserves the stored recipe arm. Recorded config.seed, not the suffix, selects the equal-n_groups/equal-epochs hiermix reference. Suffix discrepancies remain visible and do not create independent seeds. Wheat test delta/95% CI/n come unrounded from ablation_report.pair (group-paired bootstrap, NB=5000, seed=13). Source deltas use admitted aggregate source legs, with image n, no per-image pairing or CI; input aggregate precision is not increased. Each LOBO fold tests one batch, validated from admitted image group IDs. LOBO has absolute image means and paired shared-image mean differences only, with contributing images/groups. Missing and structural-no-head rows remain explicit; zero status counts are printed too. hiermixD_s1t1 is excluded from the capped descriptive tally and cannot be promoted. No ablation cell enters the pre-registered primary criterion. Only the three new evidence exports are written; existing exports and all original inputs are never overwritten."
+}

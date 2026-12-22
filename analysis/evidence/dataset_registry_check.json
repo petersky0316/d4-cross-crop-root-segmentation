@@ -1,0 +1,21 @@
+{
+  "source_url": "https://api.datacite.org/dois/10.5524/100651",
+  "doi": "10.5524/100651",
+  "titles": [
+    {
+      "lang": "en-US",
+      "title": "Supporting data for \"RootNav 2.0: Deep Learning for Automatic Navigation of Complex Plant Root Architectures\""
+    }
+  ],
+  "rightsList": [
+    {
+      "lang": "en",
+      "rights": "Creative Commons Zero v1.0 Universal",
+      "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc0-1.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "version": "2025-05-26T17:20:18.000Z"
+}

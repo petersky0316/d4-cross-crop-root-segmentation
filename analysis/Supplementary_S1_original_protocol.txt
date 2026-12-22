@@ -1,0 +1,163 @@
+### 2.10 Pre-registered decision rule
+
+The method is declared to count only if `hiermix` beats both `srcpt_finetune` and `scratch` on the
+lateral column, with the bootstrap interval excluding zero in at least two seeds, at two or more
+budget points, while source-domain retention holds (coarse Dice at least 95 % of the
+source-pretrain anchor, main and lateral drops at most 0.02). Anything else is written up as a
+negative result. The rule and its branch text were fixed before the grid was run and are not
+modified by any observation made while running it.
+
+
+### 2.12 Pre-registration addendum for the three follow-up runs
+
+This addendum was written before the runs were booked (2026-12-02), and §2.10's rule and branch text
+are not touched by it: the follow-up arms are controls for ceiling statements, not additional
+opponents, so `hiermix200` and `fullref200` never enter the criterion's `hiermix − {srcpt_finetune,
+scratch}` legs and no verdict printed by `gate.py` can move because of them.
+
+Three comparison rules are fixed here rather than after the fact.
+
+1. **Epoch-mismatched pairs are read endpoint-to-endpoint.** A 100-epoch run selects its checkpoint
+   from 10 validation points, a 200-epoch run from 20, so a `best`-side contrast between them mixes
+   the extra epochs with extra selection opportunity. The primary reading of `hiermix200` against
+   `hiermix`, `fullref` and `fullref200` is therefore the `final` convention; the `best` cells are
+   published beside them and are never quoted alone. Where the two conventions agree on a boundary
+   row (`best_ep == last_ep`) the agreement is arithmetic and is labelled as such, as in §3.7–§3.9.
+2. **Every new directory is scored under both conventions.** Wheat's endpoint legs need their own
+   `ckptfinal_`/`srcfinal_` receipts and tomato's an inline `DONE … ckpt=final` receipt, so a
+   follow-up arm cannot introduce a single-convention cell into a dual-convention table; a
+   convention gap is an absent read, never a null result.
+3. **The tomato follow-up stays thin-pool.** Its contrast cells resample 8 independent plant units,
+   so any tomato tag from these runs carries the starred reading of §3.9 and cannot be written as a
+   significance claim; the wheat follow-up resamples 191 groups and inherits §3.4's counting rules.
+
+The booked cost, priced by `cost.py` from the medians of the runs already on each ledger, is
+**8.8 GPU·h** for the three tomato reference runs (each `fullref` median train leg × 2), **31.3 GPU·h**
+for the wheat batch (three `hiermix200` runs at the `hiermix` median × 2, plus one `hiermixD` run at
+its own 258 + 28 min median) and **1.0 GPU·h** for the eleven endpoint re-score rows — **41.1 GPU·h**
+in total. That sentence is the price fixed before launch and is kept as booked; what the same seven
+rows measured once their `START`/`TRAIN_END`/`DONE` stamps exist is in §3.12 — 27.55 h of wheat
+training and 8.72 h of tomato training read from those stamps, plus 1.72 h of their own eval passes
+(`TRAIN_END`→`DONE` of the train rows), and the eleven endpoint legs **priced rather than measured**,
+because an eval-only row emits no `START`: `cost.py` prints 0.9 GPU·h on the wheat ledger and 0.1 on
+tomato's from each one's own per-pass medians. That is **38.9 GPU·h**; read the same tails as elapsed
+ledger gaps instead and it is **39.3 GPU·h**, so the batch is **38.9–39.3 GPU·h** and the booking sat
+**4.4–5.4 %** above the work.
+Two causes are named rather than absorbed as rounding (measured 2026-12-02 22:21 from
+`cost.py m2.log 4` and `cost.py m3_tomato.log 4`). The `× 2` inside both booked terms prices a twin at
+twice its parent's *median*, and doubling the epoch count does not double the run:
+`m2_hiermix200_g15_s*` measured 469–482 min where twice the `hiermix` median is 508–518, and
+`m3t_fullref200_b1.0_s*` measured 170–178 where twice the tomato `fullref` median is 176–182. The
+eleven legs are the other cause: an eval-only row emits no `START`, so its minutes are read off the
+ledger's medians rather than measured, and `cost.py` priced tomato's three with wheat's 10.0 / 9.0 /
+3.4 min against a pool of 8 units and 61 images.
+
+At the close of that batch two follow-up points were still unbooked, and their prices were re-measured
+after it landed instead of carried over: a second `hiermix200` budget (three seeds at g40, each parent's
+`config.json` copied and only `--epochs 200` changed) was **25.6 GPU·h** — `cost.py` printing 24.9 for
+the training rows and 0.7 for their endpoint legs, 6.2 h of wall at four cards with no co-tenant and
+8.4 h at the ×1.35 uplift — and a true seed-1 `hiermixD` replicate (`_s1t1`, repairing the omitted
+`--seed`) was **4.3 GPU·h**, which is itself an effect of that batch: the pricer reads the arm's own
+median, and `hiermixD`'s median was 236 + 23 min over the three rows then receipted where it had been
+258 + 28 over the two that existed at the previous booking time. Neither was booked then, so the
+alignment claim covered one budget and the detached-coupling variant two distinct initialisation seeds.
+A rapeseed `fullref` arm was a third gap of the same kind, at **12.6 GPU·h**, and that number was
+itself a fallback rather than a measurement: the rapeseed ledger had no `fullref` median to read, so
+`cost.py` printed `3 priced like hiermix` and charged each row that arm's 245 + 6 min,
+which bounds a run whose own pace is unmeasured.
+
+All three are booked and landed (2026-12-03, §3.12), and the only price that missed is the fallback this
+section just named. The g40 twins started together at 11:30 and read 472 / 465 / 481 min of training
+plus 25 / 24 / 25 min of their own eval passes — 497 / 489 / 506 min, **24.9 GPU·h**, which is the number
+the pricer printed for those three rows, so the `× 2` scaling did not bite at this tier the way it bit at
+g15. `_s1t1` measured 230 + 20 min = **4.2 GPU·h** against 4.3. The four new wheat directories together
+therefore came in at **29.0 GPU·h** of whole train rows against the staged queue's printed 29.2, and
+their eight endpoint legs stay priced rather than measured (0.9 GPU·h: 4 × test-pass @10.0 min plus
+4 × src-pass @3.3 min, §2.13 item 4) with receipts at 19:50–20:10. On rapeseed the class witness was the
+better model: `LIKE=scratch` predicted 4.7 GPU·h and the three rows measured 91 / 96 / 94 min of training
+and 2 min of tail each — **4.8 GPU·h**, where the default rule had charged 12.6, an over-price of
+7.8 GPU·h or 62 % of the bound §2.12 had to fall back on. That ledger now prints
+`median fullref train=94min eval=2min` beside `median scratch train=92min eval=2min`, which confirms on a
+third target the rule `cost.py` states in its own comment: the pace is set by the replayed patches and
+the extra heads, not by the labelled-group count, so `fullref` runs at the `scratch` pace wherever it has
+been measured. The batch is **34.7 GPU·h against the 34.8 booked** (29.0 + 4.8 measured train rows,
+0.9 priced legs), and the twin arm now owns six receipted rows — `cost.py m2.log 4` prints
+`median hiermix200 train=473min eval=25min` — so a further budget is priced from that median instead of
+from scaling a parent.
+
+
+### 2.13 Pre-registration addendum for the second follow-up batch
+
+Written before these runs were booked (2026-12-03 09:49), and like §2.12 it leaves §2.10's rule and
+branch text untouched. The three arms are `hiermix200` at a second labelled budget
+(`m2_hiermix200_g40_s{0,1,2}`), a true seed-1 replicate of the detached-coupling ablation
+(`m2_hiermixD_g40_s1t1`) and a rapeseed reference arm (`m3r_fullref_b1.0_s{0,1,2}`). None is an
+opponent of the criterion — the pre-registered legs are `hiermix − {srcpt_finetune, scratch}` — so no
+verdict line printed by `gate.py` can move because of this batch, and none of the three may be
+re-described as a method.
+
+Four reading rules are fixed here rather than after the fact.
+
+1. **The second budget either replicates the ceiling statement or narrows it.** `hiermix200` is
+   published as a twin control at one cell (g15), where `hiermix200 − hiermix` reads four LOSE and two
+   ns on the `final` side and `hiermix200 − fullref200` reads 0 WIN / 0 ns / 18 LOSE. The g40 cells
+   join that row through the whitelist the table already uses (`ARM_NGS` in `paper_table.py`,
+   `SINGLE_BUDGET` in `gate.py`), and the change is additive: regenerating must reproduce every
+   already-published cell byte-for-byte, with the g40 row as the only difference. If the three g40
+   columns keep that direction, §3.4's reading that the deficit belongs to the labels rather than to
+   the compute may be stated at two budget tiers. If a g40 cell is ns or reverses, the claim stays
+   single-budget, the g40 row is reported as the boundary condition it is, and the two tiers are
+   never averaged into one figure.
+2. **Rapeseed's follow-up is booked into the convention its own wave has.** `m3.sh` scores at the
+   *worker's* `CKPT`, and every `DONE` line on the rapeseed ledger reads `ckpt=final` — 18 receipted
+   rows, inline `ckpt=best` 0 — so the endpoint artefacts are what the arm's own train row writes and a
+   separate `--ckpt final` leg would re-score the same file. The three sidecar rows staged for this
+   batch are therefore withdrawn, not priced; the earlier reading of them as `[unpriced]` was an
+   artefact-dialect effect (this wave names its scores `eval_test.final.json` and never writes
+   `eval_test.json`), not a missing receipt. §2.12's rule 2, that every new directory is scored under
+   both conventions, does not bind here because its premise is a dual-convention table and this table
+   publishes an empty `best` column by design. Fixed now as a consequence: the new cells cannot
+   support a cross-convention robustness sentence, the arm owns no source head so it contributes no
+   retention read, its contrast cells resample 9 independent batch units (15 images) and carry §3.10's
+   starred thin-pool reading, and with one budget tier §2.10's two-point requirement stays
+   unreachable with or without these runs.
+3. **`hiermixD _s1t1` repairs seed provenance and buys nothing else.** `gate.run()` names a run
+   `{PFX}{arm}_g{ng}_s{seed}`, so that directory — and the two `abNohier` directories that already
+   carry `config.seed` 1 and 2 — sit outside every resolver until a seed-tag override lands, and the
+   ablation arms are in no published table (§3.12) with no ablation reporter to place them in. This
+   run may change one sentence: the detached-coupling variant rests on two distinct initialisation
+   seeds (`config.seed` 0 / 0 / 2) rather than on one mislabelled triple. It may not add a numeric
+   ablation claim, and it does not promote the variant, which failed the promotion rule fixed on
+   2026-11-25.
+
+   Superseded on 2026-12-04 in its premise, not in its cap. The reporter this item said did not exist
+   now exists — `ablation_report.py`, one of the 26 code files in the release, read by both auditors
+   under `WAVE=wheat` — and it resolves a seed-tagged directory by the seed its own `config.json`
+   records rather than by its name, so the family's deltas are generator-printed figures and
+   "outside every resolver" is no longer the reason they were unquotable. What the run bought is the
+   one sentence this item allowed, with one seed more than it predicted: the detached-coupling variant
+   rests on `config.seed` 0 / 0 / 1 / 2, three distinct initialisations over four directories, and the
+   `_s1` suffix still disagrees with the record. The cap holds where it was checkable: `gate.run()`
+   cannot name that directory, so no published table cell, no criterion term of §2.10 and no arm mean
+   moved because of it. The family tally does move — it pools every paired run, and this run supplies
+   its family's only coarse and main wins — so a tally quoted as the pooled count would have broken
+   the rule with no sentence anywhere showing the break. The report now prints the count with the
+   capped run removed as well, and §3.12 gives both forms side by side, which is the only arrangement
+   in which a printed cap can be told from an asserted one. Nothing in this supersession promotes the
+   variant: the 2026-11-25 promotion rule is why the exclusion exists, and an exclusion a generator
+   prints is still not a gate that admits.
+4. **The price is the pricer's printed line, and a class witness supersedes the fallback.** On the
+   staged wheat queue `cost.py` prints `pending 12 jobs -> 29.2 GPU·h` with `0 priced like hiermix`,
+   `8 -> 0.9 GPU·h (4x src-pass @3.3min, 4x test-pass @10.0min)` for the endpoint legs — both
+   conventions for each of the four new wheat directories, including the ablation replicate — and
+   `pending TOTAL incl. eval-only: 30.1 GPU·h`, which is 7.5 h of wall at four cards with no
+   co-tenant and 10.2 h at the ×1.35 uplift. For rapeseed the default rule prints 12.6 GPU·h by
+   charging each row `hiermix`'s 245 + 6 min, and that model is wrong: `fullref` trains the target
+   fine head only, with no replayed source patch and no hierarchy term, measured at 107 min against
+   `hiermix`'s 254 on wheat and 88 against 234 on tomato — the pace of the `scratch` family. Priced
+   from that witness the same three rows print `priced like LIKE=scratch at 94min` and a total of
+   **4.7 GPU·h** (1.2 h of wall, 1.6 h uplifted). The batch is booked at **34.8 GPU·h** against the
+   fallback's 42.7, with §2.12's 12.6 standing as the bound it was written as. What the seven rows
+   actually measured belongs to §3.12 once their `START`/`TRAIN_END`/`DONE` stamps exist; an eval-only
+   leg stays priced rather than measured, because it emits no `START`.
+

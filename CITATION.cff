@@ -1,0 +1,81 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite the software together with the companion
+  manuscript; the two input data records are listed under references.
+title: "D4: cross-species transfer of hierarchical root labels under a low-annotation budget"
+type: software
+authors:
+  - family-names: Peng
+    given-names: Qi
+    orcid: https://orcid.org/0000-0002-5693-0480
+  - family-names: Tu
+    given-names: Lifen
+    orcid: https://orcid.org/0000-0002-5774-8138
+contact:
+  family-names: Tu
+  given-names: Lifen
+  orcid: https://orcid.org/0000-0002-5774-8138
+  email: iteachtu@hbeu.edu.cn
+repository-code: https://github.com/petersky0316/d4-cross-crop-root-segmentation
+license: MIT
+abstract: >-
+  Training, evaluation, table-generation and audit scripts for a controlled
+  cross-species root segmentation study. Arabidopsis is the labelled source and
+  wheat, tomato and rapeseed are targets; wheat labels are restricted to 15, 40,
+  80 or 125 of 1,244 training groups. The repository contains no images, no
+  derived masks, no trained weights and no result records: it reconstructs the
+  reported tables and figures from the shipped audited evidence CSV files, and
+  reproduces the full pipeline when the public data deposits are supplied.
+keywords:
+  - root phenotyping
+  - transfer learning
+  - semantic segmentation
+  - annotation budget
+  - reproducibility
+references:
+  - type: data
+    title: 'Supporting data for "RootNav 2.0: Deep Learning for Automatic Navigation of Complex Plant Root Architectures"'
+    authors:
+      - family-names: Yasrab
+        given-names: Robail
+      - family-names: Atkinson
+        given-names: Jonathan A
+      - family-names: Wells
+        given-names: Darren M
+      - family-names: French
+        given-names: Andrew P
+      - family-names: Pridmore
+        given-names: Tony P
+      - family-names: Pound
+        given-names: Michael P
+    doi: 10.5524/100651
+    year: 2019
+    publisher:
+      name: GigaScience Database
+  - type: data
+    title: 'Supporting data for "ChronoRoot 2.0: An Open AI-Powered Platform for 2D Temporal Plant Phenotyping"'
+    authors:
+      - name: Legascue M F
+      - name: Boccardo N A
+      - name: Pereyra-Bistrain L I
+      - name: Ricardi M M
+      - name: Bonazzola R
+      - name: Santoro L J
+      - name: Barrios A
+      - name: Crespi M
+      - name: Catulo F B
+      - name: Benhamed M
+      - name: Blein T
+      - name: Ferrante E
+      - name: Ariel F
+      - name: Petrillo E
+      - name: Villarreal S N
+      - name: Aballay F E
+      - name: Gaggion N
+      - name: Rodriguez F S
+      - name: Mammarella M F
+      - name: Accavallo F
+    doi: 10.5524/102804
+    year: 2026
+    publisher:
+      name: GigaScience Database

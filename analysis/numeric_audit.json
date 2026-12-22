@@ -1,0 +1,92 @@
+{
+  "wheat:srcpt_finetune:genpt": {
+    "positive": 50,
+    "overlapping": 16,
+    "negative": 6,
+    "total": 72
+  },
+  "wheat:genpt:scratch": {
+    "positive": 23,
+    "overlapping": 21,
+    "negative": 28,
+    "total": 72
+  },
+  "wheat:hiermix:scratch": {
+    "positive": 49,
+    "overlapping": 13,
+    "negative": 10,
+    "total": 72
+  },
+  "wheat:hiermix:srcpt_finetune": {
+    "positive": 24,
+    "overlapping": 16,
+    "negative": 32,
+    "total": 72
+  },
+  "tomato:srcpt_finetune:genpt": {
+    "positive": 20,
+    "overlapping": 32,
+    "negative": 2,
+    "total": 54
+  },
+  "tomato:hiermix:scratch": {
+    "positive": 37,
+    "overlapping": 17,
+    "negative": 0,
+    "total": 54
+  },
+  "tomato:hiermix:srcpt_finetune": {
+    "positive": 14,
+    "overlapping": 39,
+    "negative": 1,
+    "total": 54
+  },
+  "rapeseed:srcpt_finetune:genpt": {
+    "positive": 9,
+    "overlapping": 0,
+    "negative": 0,
+    "total": 9
+  },
+  "rapeseed:genpt:scratch": {
+    "positive": 2,
+    "overlapping": 0,
+    "negative": 7,
+    "total": 9
+  },
+  "wheat:lateral:fullref": {
+    "negative": 24,
+    "total": 24,
+    "range": [
+      -0.17345318953172587,
+      -0.010823212874706856
+    ]
+  },
+  "wheat:lateral:fullref200": {
+    "negative": 24,
+    "total": 24,
+    "range": [
+      -0.19056693107705885,
+      -0.022283627965017386
+    ]
+  },
+  "reference_duration": {
+    "cells": 18,
+    "counts": [
+      14,
+      4,
+      0
+    ],
+    "delta_range": [
+      -0.0014,
+      0.0236
+    ]
+  },
+  "wheat:checkpoint": {
+    "pairs": 351,
+    "interval_supported_reversals": 26
+  },
+  "tomato:checkpoint": {
+    "pairs": 225,
+    "interval_supported_reversals": 0
+  }
+}
